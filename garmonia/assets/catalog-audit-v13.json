@@ -1,0 +1,89 @@
+{
+  "asOf": "2026-11-28",
+  "note": "Public sources are cached and are not an owner-approved current price list. Retain conservative published items; unverified old services redirected.",
+  "sources": [
+    "https://estetica-garmonia.clients.site/",
+    "https://yandex.ru/medicine/clinic/tsentr-estetiki-garmonia_217309897760"
+  ],
+  "published": [
+    {
+      "id": 1,
+      "name": "Уход за лицом",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 8,
+      "name": "Массаж лица",
+      "source": "review",
+      "price": null
+    },
+    {
+      "id": 15,
+      "name": "Аппаратная косметология",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 57,
+      "name": "Уход за телом",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 52,
+      "name": "Классический массаж",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 51,
+      "name": "Антицеллюлитный массаж",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 54,
+      "name": "Лечебный массаж",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 55,
+      "name": "SPA-процедуры",
+      "source": "site",
+      "price": null
+    },
+    {
+      "id": 42,
+      "name": "Коррекция фигуры аппаратом EMSCULPT",
+      "source": "price",
+      "price": "2 000 ₽ / 30 мин"
+    },
+    {
+      "id": 61,
+      "name": "Маникюр + гель лак",
+      "source": "price",
+      "price": "2 700 ₽"
+    },
+    {
+      "id": 62,
+      "name": "Маникюр с укреплением гелем",
+      "source": "price",
+      "price": "2 500 ₽"
+    },
+    {
+      "id": 74,
+      "name": "Педикюр",
+      "source": "review",
+      "price": null
+    },
+    {
+      "id": 91,
+      "name": "Прокол ушей системой Panthere de Tinel",
+      "source": "price",
+      "price": "1 500 ₽ / 2 шт."
+    }
+  ],
+  "withdrawn": 78
+}
