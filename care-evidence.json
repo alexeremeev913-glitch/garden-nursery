@@ -1,0 +1,4995 @@
+{
+  "Abies balsamea": {
+    "title": "Abies balsamea",
+    "source": "https://plants.ces.ncsu.edu/plants/abies-balsamea/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Conical",
+        "Erect",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Abies concolor": {
+    "title": "Abies concolor",
+    "source": "https://plants.ces.ncsu.edu/plants/abies-concolor/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Abies koreana": {
+    "title": "Abies koreana",
+    "source": "https://plants.ces.ncsu.edu/plants/abies-koreana/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Abies nordmanniana": {
+    "title": "Abies nordmanniana",
+    "source": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Acer": {
+    "title": "Acer",
+    "source": "https://plants.ces.ncsu.edu/plants/acer/",
+    "fields": {
+      "Plant Type": [
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen",
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Acer platanoides": {
+    "title": "Acer platanoides",
+    "source": "https://plants.ces.ncsu.edu/plants/acer-platanoides/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Acer tataricum subsp. ginnala": {
+    "title": "Acer tataricum subsp. ginnala",
+    "source": "https://plants.ces.ncsu.edu/plants/acer-tataricum-subsp-ginnala/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Multi-stemmed",
+        "Open",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Actinidia kolomikta": {
+    "title": "Actinidia kolomikta",
+    "source": "https://plants.ces.ncsu.edu/plants/actinidia-kolomikta/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Perennial",
+        "Vine"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Climbing",
+        "Dense",
+        "Erect",
+        "Irregular",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Aesculus hippocastanum": {
+    "title": "Aesculus hippocastanum",
+    "source": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+    "fields": {
+      "Plant Type": [
+        "Poisonous",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Oval",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Ajuga reptans": {
+    "title": "Ajuga reptans",
+    "source": "https://plants.ces.ncsu.edu/plants/ajuga-reptans/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen",
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Dense",
+        "Horizontal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Alchemilla mollis": {
+    "title": "Alchemilla mollis",
+    "source": "https://plants.ces.ncsu.edu/plants/alchemilla-mollis/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Perennial"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Mounding",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Allium schoenoprasum": {
+    "title": "Allium schoenoprasum",
+    "source": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Cool Season Vegetable",
+        "Edible",
+        "Herb",
+        "Herbaceous Perennial",
+        "Houseplant",
+        "Vegetable"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Clumping"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Aquilegia": {
+    "title": "Aquilegia",
+    "source": "https://plants.ces.ncsu.edu/plants/aquilegia/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Aronia melanocarpa": {
+    "title": "Aronia melanocarpa",
+    "source": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Multi-stemmed",
+        "Multi-trunked",
+        "Open",
+        "Rounded",
+        "Spreading"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Aruncus dioicus": {
+    "title": "Aruncus dioicus",
+    "source": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Astilbe japonica": {
+    "title": "Astilbe japonica",
+    "source": "https://plants.ces.ncsu.edu/plants/astilbe-japonica/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Clumping",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Berberis thunbergii": {
+    "title": "Berberis thunbergii",
+    "source": "https://plants.ces.ncsu.edu/plants/berberis-thunbergii/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Oval",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Very Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Betula pendula": {
+    "title": "Betula pendula",
+    "source": "https://plants.ces.ncsu.edu/plants/betula-pendula/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Oval",
+        "Pyramidal",
+        "Rounded",
+        "Weeping"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Brunnera macrophylla": {
+    "title": "Brunnera macrophylla",
+    "source": "https://plants.ces.ncsu.edu/plants/brunnera-macrophylla/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Callitropsis nootkatensis": {
+    "title": "Callitropsis nootkatensis",
+    "source": "https://plants.ces.ncsu.edu/plants/callitropsis-nootkatensis/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Erect",
+        "Pyramidal",
+        "Weeping"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ]
+    }
+  },
+  "Calluna vulgaris": {
+    "title": "Calluna vulgaris",
+    "source": "https://plants.ces.ncsu.edu/plants/calluna-vulgaris/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Ascending",
+        "Dense",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Chamaecyparis obtusa": {
+    "title": "Chamaecyparis obtusa",
+    "source": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Broad",
+        "Pyramidal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Clematis": {
+    "title": "Clematis",
+    "source": "https://plants.ces.ncsu.edu/plants/clematis/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Perennial",
+        "Poisonous",
+        "Vine",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen",
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Climbing",
+        "Dense",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Convallaria majalis": {
+    "title": "Convallaria majalis",
+    "source": "https://plants.ces.ncsu.edu/plants/convallaria-majalis/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Perennial",
+        "Poisonous"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil Drainage": [
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Cornus alba": {
+    "title": "Cornus alba",
+    "source": "https://plants.ces.ncsu.edu/plants/cornus-alba/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Erect",
+        "Multi-stemmed"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Cornus sericea": {
+    "title": "Cornus sericea",
+    "source": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Multi-stemmed",
+        "Multi-trunked",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Corylus avellana": {
+    "title": "Corylus avellana",
+    "source": "https://plants.ces.ncsu.edu/plants/corylus-avellana/",
+    "fields": {
+      "Plant Type": [
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Rounded"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Cotinus coggygria": {
+    "title": "Cotinus coggygria",
+    "source": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Multi-trunked",
+        "Open",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Cotoneaster horizontalis": {
+    "title": "Cotoneaster horizontalis",
+    "source": "https://plants.ces.ncsu.edu/plants/cotoneaster-horizontalis/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen",
+        "Deciduous",
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Horizontal",
+        "Prostrate",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Dahlia": {
+    "title": "Dahlia",
+    "source": "https://plants.ces.ncsu.edu/plants/dahlia/",
+    "fields": {
+      "Plant Type": [
+        "Annual",
+        "Bulb",
+        "Herbaceous Perennial",
+        "Poisonous"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Dasiphora fruticosa": {
+    "title": "Dasiphora fruticosa",
+    "source": "https://plants.ces.ncsu.edu/plants/dasiphora-fruticosa/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Mounding",
+        "Multi-stemmed",
+        "Prostrate",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Delphinium": {
+    "title": "Delphinium",
+    "source": "https://plants.ces.ncsu.edu/plants/delphinium/",
+    "fields": {
+      "Plant Type": [
+        "Annual",
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Poisonous"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Deschampsia cespitosa": {
+    "title": "Deschampsia cespitosa",
+    "source": "https://plants.ces.ncsu.edu/plants/deschampsia-cespitosa/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Ornamental Grasses and Sedges"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Dense",
+        "Erect",
+        "Open"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil Drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer",
+        "Winter"
+      ]
+    }
+  },
+  "Dianthus": {
+    "title": "Dianthus",
+    "source": "https://plants.ces.ncsu.edu/plants/dianthus/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Poisonous"
+      ],
+      "Habit/Form": [
+        "Cascading",
+        "Clumping",
+        "Erect",
+        "Mounding",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Dianthus deltoides": {
+    "title": "Dianthus deltoides",
+    "source": "https://plants.ces.ncsu.edu/plants/dianthus-deltoides/",
+    "fields": {
+      "Plant Type": [
+        "Annual",
+        "Herbaceous Perennial",
+        "Poisonous",
+        "Wildflower"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Mounding",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Dianthus gratianopolitanus": {
+    "title": "Dianthus gratianopolitanus",
+    "source": "https://plants.ces.ncsu.edu/plants/dianthus-gratianopolitanus/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Poisonous"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Dense",
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Dracaena": {
+    "title": "Dracaena",
+    "source": "https://plants.ces.ncsu.edu/plants/dracaena/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Houseplant",
+        "Perennial",
+        "Poisonous",
+        "Shrub",
+        "Succulent",
+        "Tree"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Light": [
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Echinacea purpurea": {
+    "title": "Echinacea purpurea",
+    "source": "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/",
+    "fields": {
+      "Plant Type": [
+        "Herb",
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Euonymus alatus": {
+    "title": "Euonymus alatus",
+    "source": "https://plants.ces.ncsu.edu/plants/euonymus-alatus/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Poisonous",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Horizontal",
+        "Mounding",
+        "Multi-stemmed",
+        "Multi-trunked",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Euonymus europaeus": {
+    "title": "Euonymus europaeus",
+    "source": "https://plants.ces.ncsu.edu/plants/euonymus-europaeus/",
+    "fields": {
+      "Plant Type": [
+        "Poisonous",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Ascending",
+        "Erect",
+        "Irregular",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Festuca glauca": {
+    "title": "Festuca glauca",
+    "source": "https://plants.ces.ncsu.edu/plants/festuca-glauca/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Ornamental Grasses and Sedges"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Dense",
+        "Mounding"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Geranium sanguineum": {
+    "title": "Geranium sanguineum",
+    "source": "https://plants.ces.ncsu.edu/plants/geranium-sanguineum/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Hemerocallis": {
+    "title": "Hemerocallis",
+    "source": "https://plants.ces.ncsu.edu/plants/hemerocallis/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Ground Cover",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Clumping",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Heuchera": {
+    "title": "Heuchera",
+    "source": "https://plants.ces.ncsu.edu/plants/heuchera/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Native Plant"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Hosta": {
+    "title": "Hosta",
+    "source": "https://plants.ces.ncsu.edu/plants/hosta/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Hydrangea paniculata": {
+    "title": "Hydrangea paniculata",
+    "source": "https://plants.ces.ncsu.edu/plants/hydrangea-paniculata/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Cascading",
+        "Erect",
+        "Horizontal",
+        "Irregular",
+        "Multi-stemmed",
+        "Vase"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Hylotelephium": {
+    "title": "Hylotelephium",
+    "source": "https://plants.ces.ncsu.edu/plants/hylotelephium/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Poisonous",
+        "Succulent"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Erect",
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry",
+        "Very Dry"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Hylotelephium spectabile": {
+    "title": "Hylotelephium spectabile",
+    "source": "https://plants.ces.ncsu.edu/plants/hylotelephium-spectabile/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Poisonous",
+        "Succulent"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Clumping"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Iris": {
+    "title": "Iris",
+    "source": "https://plants.ces.ncsu.edu/plants/iris/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Herbaceous Perennial",
+        "Poisonous"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Iris pseudacorus": {
+    "title": "Iris pseudacorus",
+    "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Water Plant",
+        "Weed"
+      ],
+      "Habit/Form": [
+        "Clumping"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Frequent Standing Water",
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Iris sibirica": {
+    "title": "Iris sibirica",
+    "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Herbaceous Perennial",
+        "Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Clumping",
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Juniperus chinensis": {
+    "title": "Juniperus chinensis",
+    "source": "https://plants.ces.ncsu.edu/plants/juniperus-chinensis/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Conical"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Juniperus conferta": {
+    "title": "Juniperus conferta",
+    "source": "https://plants.ces.ncsu.edu/plants/juniperus-conferta/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Dense",
+        "Prostrate",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ]
+    }
+  },
+  "Juniperus horizontalis": {
+    "title": "Juniperus horizontalis",
+    "source": "https://plants.ces.ncsu.edu/plants/juniperus-horizontalis/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Juniperus scopulorum": {
+    "title": "Juniperus scopulorum",
+    "source": "https://plants.ces.ncsu.edu/plants/juniperus-scopulorum/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Erect",
+        "Pyramidal",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Juniperus virginiana": {
+    "title": "Juniperus virginiana",
+    "source": "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Poisonous",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ]
+    }
+  },
+  "Lamium galeobdolon": {
+    "title": "Lamium galeobdolon",
+    "source": "https://plants.ces.ncsu.edu/plants/lamium-galeobdolon/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil Drainage": [
+        "Very Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Larix decidua": {
+    "title": "Larix decidua",
+    "source": "https://plants.ces.ncsu.edu/plants/larix-decidua/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous",
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Horizontal",
+        "Irregular",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Lavandula angustifolia": {
+    "title": "Lavandula angustifolia",
+    "source": "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Herbaceous Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Broad",
+        "Mounding",
+        "Multi-stemmed",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Leymus arenarius": {
+    "title": "Leymus arenarius",
+    "source": "https://plants.ces.ncsu.edu/plants/leymus-arenarius/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Ornamental Grasses and Sedges"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen",
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Erect",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Liatris spicata": {
+    "title": "Liatris spicata",
+    "source": "https://plants.ces.ncsu.edu/plants/liatris-spicata/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Lilium": {
+    "title": "Lilium",
+    "source": "https://plants.ces.ncsu.edu/plants/lilium/",
+    "fields": {
+      "Plant Type": [
+        "Bulb",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Lonicera periclymenum": {
+    "title": "Lonicera periclymenum",
+    "source": "https://plants.ces.ncsu.edu/plants/lonicera-periclymenum/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Vine"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Climbing"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Malus": {
+    "title": "Malus",
+    "source": "https://plants.ces.ncsu.edu/plants/malus/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Irregular",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Malus domestica": {
+    "title": "Malus domestica",
+    "source": "https://plants.ces.ncsu.edu/plants/malus-domestica/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Microbiota decussata": {
+    "title": "Microbiota decussata",
+    "source": "https://plants.ces.ncsu.edu/plants/microbiota-decussata/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Molinia caerulea": {
+    "title": "Molinia caerulea",
+    "source": "https://plants.ces.ncsu.edu/plants/molinia-caerulea/",
+    "fields": {
+      "Plant Type": [
+        "Ornamental Grasses and Sedges",
+        "Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Clumping",
+        "Erect",
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Neillia incisa": {
+    "title": "Neillia incisa",
+    "source": "https://plants.ces.ncsu.edu/plants/neillia-incisa/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Broad",
+        "Dense",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Origanum vulgare": {
+    "title": "Origanum vulgare",
+    "source": "https://plants.ces.ncsu.edu/plants/origanum-vulgare/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Herb",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Cascading",
+        "Horizontal",
+        "Multi-stemmed",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Pachysandra terminalis": {
+    "title": "Pachysandra terminalis",
+    "source": "https://plants.ces.ncsu.edu/plants/pachysandra-terminalis/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Horizontal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Phalaris arundinacea": {
+    "title": "Phalaris arundinacea",
+    "source": "https://plants.ces.ncsu.edu/plants/phalaris-arundinacea/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Ornamental Grasses and Sedges",
+        "Weed"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Erect",
+        "Open"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Phedimus spurius": {
+    "title": "Phedimus spurius",
+    "source": "https://plants.ces.ncsu.edu/plants/phedimus-spurius/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Poisonous"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Dense",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Very Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Philadelphus coronarius": {
+    "title": "Philadelphus coronarius",
+    "source": "https://plants.ces.ncsu.edu/plants/philadelphus-coronarius/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Ascending",
+        "Dense",
+        "Erect",
+        "Multi-stemmed",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Phlox paniculata": {
+    "title": "Phlox paniculata",
+    "source": "https://plants.ces.ncsu.edu/plants/phlox-paniculata/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Erect",
+        "Multi-stemmed",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Phlox subulata": {
+    "title": "Phlox subulata",
+    "source": "https://plants.ces.ncsu.edu/plants/phlox-subulata/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Dense",
+        "Horizontal",
+        "Prostrate",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Physocarpus opulifolius": {
+    "title": "Physocarpus opulifolius",
+    "source": "https://plants.ces.ncsu.edu/plants/physocarpus-opulifolius/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Dense",
+        "Erect",
+        "Multi-stemmed",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Picea abies": {
+    "title": "Picea abies",
+    "source": "https://plants.ces.ncsu.edu/plants/picea-abies/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Conical",
+        "Dense",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Picea omorika": {
+    "title": "Picea omorika",
+    "source": "https://plants.ces.ncsu.edu/plants/picea-omorika/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Conical",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Picea pungens": {
+    "title": "Picea pungens",
+    "source": "https://plants.ces.ncsu.edu/plants/picea-pungens/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Conical",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Picea sitchensis": {
+    "title": "Picea sitchensis",
+    "source": "https://plants.ces.ncsu.edu/plants/picea-sitchensis/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Conical",
+        "Horizontal",
+        "Open",
+        "Pyramidal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Pinus": {
+    "title": "Pinus",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus/",
+    "fields": {
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ]
+    }
+  },
+  "Pinus banksiana": {
+    "title": "Pinus banksiana",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-banksiana/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Open",
+        "Pyramidal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Pinus densiflora": {
+    "title": "Pinus densiflora",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-densiflora/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Horizontal",
+        "Mounding",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Pinus flexilis": {
+    "title": "Pinus flexilis",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-flexilis/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Pinus heldreichii": {
+    "title": "Pinus heldreichii",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-heldreichii/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Oval",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Pinus mugo": {
+    "title": "Pinus mugo",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-mugo/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Broad",
+        "Multi-stemmed",
+        "Pyramidal",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Pinus nigra": {
+    "title": "Pinus nigra",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-nigra/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Broad",
+        "Dense",
+        "Erect",
+        "Horizontal",
+        "Mounding",
+        "Pyramidal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Pinus parviflora": {
+    "title": "Pinus parviflora",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-parviflora/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Pyramidal",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ]
+    }
+  },
+  "Pinus sylvestris": {
+    "title": "Pinus sylvestris",
+    "source": "https://plants.ces.ncsu.edu/plants/pinus-sylvestris/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Conical",
+        "Open",
+        "Pyramidal",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Primula": {
+    "title": "Primula",
+    "source": "https://plants.ces.ncsu.edu/plants/primula/",
+    "fields": {
+      "Plant Type": [
+        "Annual"
+      ],
+      "Habit/Form": [
+        "Mounding"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Prunus avium": {
+    "title": "Prunus avium",
+    "source": "https://plants.ces.ncsu.edu/plants/prunus-avium/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Poisonous",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Conical"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Prunus cerasifera": {
+    "title": "Prunus cerasifera",
+    "source": "https://plants.ces.ncsu.edu/plants/prunus-cerasifera/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Rounded",
+        "Spreading",
+        "Vase"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Prunus virginiana": {
+    "title": "Prunus virginiana",
+    "source": "https://plants.ces.ncsu.edu/plants/prunus-virginiana/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Irregular",
+        "Oval",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Pulmonaria officinalis": {
+    "title": "Pulmonaria officinalis",
+    "source": "https://plants.ces.ncsu.edu/plants/pulmonaria-officinalis/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Creeping",
+        "Horizontal",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Quercus rubra": {
+    "title": "Quercus rubra",
+    "source": "https://plants.ces.ncsu.edu/plants/quercus-rubra/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Poisonous",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Conical",
+        "Dense",
+        "Erect",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Rhododendron": {
+    "title": "Rhododendron",
+    "source": "https://plants.ces.ncsu.edu/plants/rhododendron/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Poisonous",
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen",
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Rosa": {
+    "title": "Rosa",
+    "source": "https://plants.ces.ncsu.edu/plants/rosa/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Ground Cover",
+        "Perennial",
+        "Rose",
+        "Shrub",
+        "Vine"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Climbing",
+        "Erect",
+        "Prostrate",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Rosa rugosa": {
+    "title": "Rosa rugosa",
+    "source": "https://plants.ces.ncsu.edu/plants/rosa-rugosa/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Rose",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Dense",
+        "Erect",
+        "Mounding",
+        "Multi-stemmed",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Rubus idaeus": {
+    "title": "Rubus idaeus",
+    "source": "https://plants.ces.ncsu.edu/plants/rubus-idaeus/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous",
+        "Semi-evergreen"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Erect",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Rudbeckia fulgida": {
+    "title": "Rudbeckia fulgida",
+    "source": "https://plants.ces.ncsu.edu/plants/rudbeckia-fulgida/",
+    "fields": {
+      "Plant Type": [
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Clumping"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Rudbeckia hirta": {
+    "title": "Rudbeckia hirta",
+    "source": "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/",
+    "fields": {
+      "Plant Type": [
+        "Annual",
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Open"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Salix": {
+    "title": "Salix",
+    "source": "https://plants.ces.ncsu.edu/plants/salix/",
+    "fields": {
+      "Plant Type": [
+        "Shrub",
+        "Tree",
+        "Weed"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Weeping"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Drainage": [
+        "Moist"
+      ]
+    }
+  },
+  "Salix purpurea": {
+    "title": "Salix purpurea",
+    "source": "https://plants.ces.ncsu.edu/plants/salix-purpurea/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Habit/Form": [
+        "Broad",
+        "Dense",
+        "Mounding",
+        "Multi-stemmed",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Moist",
+        "Occasional Flooding",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Salvia nemorosa": {
+    "title": "Salvia nemorosa",
+    "source": "https://plants.ces.ncsu.edu/plants/salvia-nemorosa/",
+    "fields": {
+      "Plant Type": [
+        "Perennial"
+      ],
+      "Habit/Form": [
+        "Clumping",
+        "Erect",
+        "Multi-stemmed"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  },
+  "Sambucus nigra": {
+    "title": "Sambucus nigra",
+    "source": "https://plants.ces.ncsu.edu/plants/sambucus-nigra/",
+    "fields": {
+      "Plant Type": [
+        "Shrub",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Multi-stemmed"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Sedum album": {
+    "title": "Sedum album",
+    "source": "https://plants.ces.ncsu.edu/plants/sedum-album/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial",
+        "Succulent"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Dense",
+        "Horizontal",
+        "Prostrate",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Very Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Sorbaria sorbifolia": {
+    "title": "Sorbaria sorbifolia",
+    "source": "https://plants.ces.ncsu.edu/plants/sorbaria-sorbifolia/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Sorbus aucuparia": {
+    "title": "Sorbus aucuparia",
+    "source": "https://plants.ces.ncsu.edu/plants/sorbus-aucuparia/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Oval",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Spiraea japonica": {
+    "title": "Spiraea japonica",
+    "source": "https://plants.ces.ncsu.edu/plants/spiraea-japonica/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub",
+        "Weed"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Erect",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Spiraea trilobata": {
+    "title": "Spiraea trilobata",
+    "source": "https://plants.ces.ncsu.edu/plants/spiraea-trilobata/",
+    "fields": {
+      "Plant Type": [
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Shallow Rocky"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Symphoricarpos albus": {
+    "title": "Symphoricarpos albus",
+    "source": "https://plants.ces.ncsu.edu/plants/symphoricarpos-albus/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Poisonous",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Syringa pubescens subsp. patula": {
+    "title": "Syringa pubescens subsp. patula",
+    "source": "https://plants.ces.ncsu.edu/plants/syringa-pubescens-subsp-patula/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Oval",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Syringa vulgaris": {
+    "title": "Syringa vulgaris",
+    "source": "https://plants.ces.ncsu.edu/plants/syringa-vulgaris/",
+    "fields": {
+      "Plant Type": [
+        "Edible",
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Ascending",
+        "Conical",
+        "Erect",
+        "Irregular",
+        "Multi-stemmed",
+        "Pyramidal",
+        "Vase"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Thuja occidentalis": {
+    "title": "Thuja occidentalis",
+    "source": "https://plants.ces.ncsu.edu/plants/thuja-occidentalis/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ]
+    }
+  },
+  "Thuja plicata": {
+    "title": "Thuja plicata",
+    "source": "https://plants.ces.ncsu.edu/plants/thuja-plicata/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Columnar",
+        "Dense",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Wet"
+      ]
+    }
+  },
+  "Thymus": {
+    "title": "Thymus",
+    "source": "https://plants.ces.ncsu.edu/plants/thymus/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herb",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping",
+        "Dense",
+        "Erect",
+        "Mounding",
+        "Prostrate"
+      ],
+      "Growth Rate": [
+        "Slow"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Thymus praecox": {
+    "title": "Thymus praecox",
+    "source": "https://plants.ces.ncsu.edu/plants/thymus-praecox/",
+    "fields": {
+      "Plant Type": [
+        "Ground Cover",
+        "Herbaceous Perennial"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Broadleaf Evergreen"
+      ],
+      "Habit/Form": [
+        "Creeping"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Tilia cordata": {
+    "title": "Tilia cordata",
+    "source": "https://plants.ces.ncsu.edu/plants/tilia-cordata/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Oval",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Summer"
+      ]
+    }
+  },
+  "Tsuga canadensis": {
+    "title": "Tsuga canadensis",
+    "source": "https://plants.ces.ncsu.edu/plants/tsuga-canadensis/",
+    "fields": {
+      "Plant Type": [
+        "Native Plant",
+        "Perennial",
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Conical",
+        "Dense",
+        "Erect",
+        "Pyramidal"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Deep shade (Less than 2 hours to no direct sunlight)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ]
+    }
+  },
+  "Ulmus glabra": {
+    "title": "Ulmus glabra",
+    "source": "https://plants.ces.ncsu.edu/plants/ulmus-glabra/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Broad",
+        "Erect",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil Drainage": [
+        "Good Drainage"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Viburnum opulus": {
+    "title": "Viburnum opulus",
+    "source": "https://plants.ces.ncsu.edu/plants/viburnum-opulus/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Dense",
+        "Erect",
+        "Multi-stemmed",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Viola": {
+    "title": "Viola",
+    "source": "https://plants.ces.ncsu.edu/plants/viola/",
+    "fields": {
+      "Plant Type": [
+        "Annual",
+        "Herbaceous Perennial",
+        "Native Plant",
+        "Wildflower"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Clumping"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Weigela florida": {
+    "title": "Weigela florida",
+    "source": "https://plants.ces.ncsu.edu/plants/weigela-florida/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Dense",
+        "Erect",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Spring",
+        "Summer"
+      ]
+    }
+  },
+  "Callitropsis nootkatensis ‘Pendula’": {
+    "title": "Callitropsis nootkatensis 'Pendula'",
+    "source": "https://plants.ces.ncsu.edu/plants/callitropsis-nootkatensis-pendula/",
+    "fields": {
+      "Plant Type": [
+        "Tree"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Needled Evergreen"
+      ],
+      "Habit/Form": [
+        "Erect",
+        "Pyramidal",
+        "Weeping"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ]
+    }
+  },
+  "Cornus sericea ‘Flaviramea’": {
+    "title": "Cornus sericea 'Flaviramea'",
+    "source": "https://plants.ces.ncsu.edu/plants/cornus-sericea-flaviramea/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Mounding",
+        "Multi-stemmed",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand",
+        "Shallow Rocky"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry",
+        "Occasionally Wet"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Euonymus alatus ‘Compactus’": {
+    "title": "Euonymus alatus 'Compactus'",
+    "source": "https://plants.ces.ncsu.edu/plants/euonymus-alatus-compactus/",
+    "fields": {
+      "Plant Type": [
+        "Poisonous",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Dense",
+        "Multi-stemmed",
+        "Rounded",
+        "Spreading"
+      ],
+      "Growth Rate": [
+        "Rapid"
+      ],
+      "Light": [
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "Clay",
+        "High Organic Matter",
+        "Loam (Silt)",
+        "Sand"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Alkaline (>8.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist",
+        "Occasionally Dry"
+      ],
+      "Flower Bloom Time": [
+        "Spring"
+      ]
+    }
+  },
+  "Hydrangea paniculata ‘Limelight’": {
+    "title": "Hydrangea paniculata 'Limelight'",
+    "source": "https://plants.ces.ncsu.edu/plants/hydrangea-paniculata-limelight/",
+    "fields": {
+      "Plant Type": [
+        "Perennial",
+        "Poisonous",
+        "Shrub"
+      ],
+      "Woody Plant Leaf Characteristics": [
+        "Deciduous"
+      ],
+      "Habit/Form": [
+        "Arching",
+        "Erect",
+        "Multi-stemmed",
+        "Open",
+        "Rounded"
+      ],
+      "Growth Rate": [
+        "Medium"
+      ],
+      "Light": [
+        "Dappled Sunlight (Shade through upper canopy all day)",
+        "Full sun (6 or more hours of direct sunlight a day)",
+        "Partial Shade (Direct sunlight only part of the day, 2-6 hours)"
+      ],
+      "Soil Texture": [
+        "High Organic Matter",
+        "Loam (Silt)"
+      ],
+      "Soil pH": [
+        "Acid (<6.0)",
+        "Neutral (6.0-8.0)"
+      ],
+      "Soil Drainage": [
+        "Good Drainage",
+        "Moist"
+      ],
+      "Flower Bloom Time": [
+        "Fall",
+        "Summer"
+      ]
+    }
+  }
+}

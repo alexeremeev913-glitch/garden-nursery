@@ -13,7 +13,8 @@ for i,row in enumerate(rows):
  n=names[name];links.append((10001+i,n['ru']+' ('+n['latin']+')'))
 base='https://alexeremeev913-glitch.github.io/garden-nursery/'
 pages=['index','catalog','professional','services','landscape','supplies','offers','blog','certificates','projects','packaging','about','contacts','delivery','reviews']
-urls=[p+'.html' for p in pages]+['product.html?id='+str(i) for i,_ in links]+['blog.html?id='+i for i in ['planting','right-place','water-and-care']]
+articles=json.loads((root/'shop-content.js').read_text().split('=',1)[1].strip().rstrip(';'))['articles']
+urls=[p+'.html' for p in pages]+['product.html?id='+str(i) for i,_ in links]+['blog.html?id='+a['id'] for a in articles]
 (root/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+html.escape(base+u)+'</loc></url>\n' for u in urls)+'</urlset>\n')
 p=root/'catalog.html'
 s=p.read_text()

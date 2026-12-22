@@ -27,7 +27,7 @@ def bundle(destination):
         mime = mimetypes.guess_type(name)[0] or "application/octet-stream"
         files[name] = [mime, base64.b64encode(path.read_bytes()).decode("ascii")]
 
-    css = (ROOT / "style.css").read_text() + "\n" + (ROOT / "botanical.css").read_text()
+    css = (ROOT / "style.css").read_text() + "\n" + (ROOT / "botanical.css").read_text() + "\n" + (ROOT / "premium.css").read_text()
     bootstrap = """
 window.PORTABLE = true;
 const files = {};
@@ -55,7 +55,7 @@ document.head.append(stylesheet);
     profile_source += "\nfor (const photo of Object.values(plantPhotos)) photo.file = files[photo.file];"
     head = (ROOT / "index.html").read_text().split("<script", 1)[0]
     head = re.sub(r"<link[^>]+>", "", head)
-    scripts = [bootstrap, pine, (ROOT / "nursery-data.js").read_text(), profile_source, (ROOT / "plant-names.js").read_text(), (ROOT / "shop-content.js").read_text(), (ROOT / "shop.js").read_text(), app]
+    scripts = [bootstrap, pine, (ROOT / "nursery-data.js").read_text(), profile_source, (ROOT / "plant-names.js").read_text(), (ROOT / "shop-content.js").read_text(), (ROOT / "shop.js").read_text(), (ROOT / "plant-care.js").read_text(), (ROOT / "premium.js").read_text(), app]
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(head + "".join(("<script id=\"shop-content\">" if i == 5 else "<script>") + s + "</script>" for i, s in enumerate(scripts)) + "</body></html>")
 
