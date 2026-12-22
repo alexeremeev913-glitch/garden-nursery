@@ -55,9 +55,9 @@ document.head.append(stylesheet);
     profile_source += "\nfor (const photo of Object.values(plantPhotos)) photo.file = files[photo.file];"
     head = (ROOT / "index.html").read_text().split("<script", 1)[0]
     head = re.sub(r"<link[^>]+>", "", head)
-    scripts = [bootstrap, pine, (ROOT / "nursery-data.js").read_text(), profile_source, app]
+    scripts = [bootstrap, pine, (ROOT / "nursery-data.js").read_text(), profile_source, (ROOT / "plant-names.js").read_text(), (ROOT / "shop-content.js").read_text(), (ROOT / "shop.js").read_text(), app]
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(head + "".join("<script>" + s + "</script>" for s in scripts) + "</body></html>")
+    destination.write_text(head + "".join(("<script id=\"shop-content\">" if i == 5 else "<script>") + s + "</script>" for i, s in enumerate(scripts)) + "</body></html>")
 
 
 if __name__ == "__main__":
