@@ -30,11 +30,18 @@ def bundle(destination):
     css = (ROOT / "style.css").read_text() + "\n" + (ROOT / "botanical.css").read_text() + "\n" + (ROOT / "premium.css").read_text()
     bootstrap = """
 window.PORTABLE = true;
-const files = {};
-for (const [path, [type, encoded]] of Object.entries(ASSET_DATA)) {
-    const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
-    files[path] = URL.createObjectURL(new Blob([bytes], {type}));
-}
+const embeddedAssets = ASSET_DATA;
+const files = new Proxy(Object.create(null), {
+    get(cache, path) {
+        if (typeof path !== 'string') return undefined;
+        if (Object.hasOwn(cache, path)) return cache[path];
+        const entry = embeddedAssets[path];
+        if (!entry) return undefined;
+        const [type, encoded] = entry;
+        const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+        return cache[path] = URL.createObjectURL(new Blob([bytes], {type}));
+    }
+});
 const stylesheet = document.createElement('style');
 stylesheet.textContent = STYLE_DATA.replace(/assets\\/[\\w./-]+/g, path => files[path] || path);
 document.head.append(stylesheet);
@@ -52,7 +59,6 @@ document.head.append(stylesheet);
         path = match[1]
         return 'href="\'+files[\'' + path + '\']+\'" download="' + Path(path).name + '"'
     app = re.sub(r'href="(assets/price-2025\.(?:csv|xlsx))" download', download, app)
-    profile_source += "\nfor (const photo of Object.values(plantPhotos)) photo.file = files[photo.file];"
     head = (ROOT / "index.html").read_text().split("<script", 1)[0]
     head = re.sub(r"<link[^>]+>", "", head)
     head = re.sub(r'<div id="app">.*?</div>(?=$)', '<div id="app"></div>', head, flags=re.S)

@@ -25,7 +25,7 @@ function packageInfo(raw=''){
 function packDrawing(kind){const root='<path d="M60 17v47m0-26-23-14m23 2 17-10M60 50 35 37m25 8 24-14" stroke="#42634c" stroke-width="3" stroke-linecap="round"/><path d="M30 36C15 19 37 9 59 17 67-1 89 13 90 25c15 5 10 23-6 26H35c-8 0-13-9-5-15Z" fill="#b2bb8c" opacity=".55"/>';const body={container:'<path d="M33 64h54l-7 42H40Z" fill="#334a3a"/><path d="M30 62h60v7H30Z" fill="#6c8266"/><path d="M45 77l3 22m12-22v22m15-22-3 22" stroke="#aebca8" opacity=".65"/>',pot:'<path d="M40 72h40l-6 34H46Z" fill="#a47758"/><path d="M36 68h48v8H36Z" fill="#c19976"/>',rootball:'<path d="M35 64Q20 97 60 109 100 97 85 64Z" fill="#947452"/><path d="m35 67 40 37m-20-40 30 30M85 67l-40 37m20-40L35 94M29 84h62M36 98h48" stroke="#e6d7b6" stroke-width="1.8" fill="none"/>',bare:'<path d="M60 58v36m0-22L35 92m25-13 25 13M60 88l-11 19m11-10 17 11m-42-16-10 11m60-11 10 11" stroke="#947452" stroke-width="3" fill="none" stroke-linecap="round"/>',unknown:'<circle cx="60" cy="86" r="22" fill="#e2e2d0"/><path d="M54 78c0-8 14-8 14 0 0 6-8 6-8 12m0 8h.1" stroke="#42634c" stroke-width="3" stroke-linecap="round" fill="none"/>'};return '<svg class="pack-drawing" viewBox="0 0 120 118" aria-hidden="true">'+root+body[kind]+'</svg>'}
 function packPanel(p){const d=dimensions(p),v=packageInfo(d.pack);return '<div class="pack-panel">'+packDrawing(v.kind)+'<div><small>Формат продажи · '+esc(v.code||'без кода')+'</small><h3>'+esc(v.title)+'</h3><p>'+esc(v.desc)+'</p>'+link('packaging','Все обозначения →','link')+'</div></div>'}
 function shopImage(value){if(typeof value==='number')return photoURL(value);let s=String(value||'');if(/^assets\/[\w./-]+$/.test(s)&&!s.includes('..'))return portable?files[s]||'':s;if(/^https?:\/\//i.test(s)||/^data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/=]+$/i.test(s))return s;return ''}
-function shopPhoto(v,alt='',cls=''){const s=shopImage(v);return s?'<img class="'+cls+'" src="'+esc(s)+'" loading="lazy" decoding="async" alt="'+esc(alt)+'">':''}
+function shopPhoto(v,alt='',cls='',eager=false){const s=shopImage(v);return s?'<img class="'+cls+'" src="'+esc(s)+'" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy"')+' decoding="async" alt="'+esc(alt)+'">':''}
 function shopWrap(page,content){return '<section class="wrap nursery-section shop-page">'+crumb(shopPages[page])+content+'</section>'}
 function shopHero(k,t,desc,img){return '<header class="shop-hero"><div><div class="eyebrow">'+k+'</div><h1>'+t+'</h1><p>'+desc+'</p></div><figure>'+shopPhoto(img,'Фотография питомника «Хвойный сад»')+'<figcaption>Питомник «Хвойный сад»</figcaption></figure></header>'}
 function shopHeading(t,desc=''){return '<header class="shop-heading"><h1>'+t+'</h1>'+(desc?'<p>'+desc+'</p>':'')+'</header>'}
@@ -67,13 +67,13 @@ function openCallback(trigger){
  if(kind==='plant'){subject='Хочу заказать растение или уточнить его наличие';extra=callbackPlantDetails(id);}
  if(kind==='offers')subject='Хочу узнать об актуальных специальных предложениях';
  if(kind==='delivery')subject='Хочу уточнить стоимость, доставку и способы оплаты';
- if(kind==='service')subject='Хочу обсудить услугу: '+id;
+ if(kind==='service'){subject='Хочу обсудить услугу: '+id;extra='<div class="callback-order callback-single"><span>Выбранная услуга</span><strong>'+esc(id)+'</strong><p>Состав и стоимость работ согласуем с вами.</p></div>';}
  setMenu(false);
  let d=document.querySelector('#callback-dialog');
  if(d?.open)d.close();if(d)d.remove();
  d=document.createElement('dialog');d.id='callback-dialog';d.className='callback-dialog';d.setAttribute('aria-labelledby','callback-title');
  d.innerHTML='<div class="callback-dialog-top">'+brandLogo()+'<button class="callback-close" type="button" aria-label="Закрыть окно" onclick="this.closest(\'dialog\').close()">×</button></div>'+requestForm(subject,[],extra);
- d.querySelector('h2').id='callback-title';
+ d.querySelector('h2').id='callback-title';if(kind==='service')d.querySelector('h2').textContent='Начнём с вашего сада';
  document.body.append(d);
  d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});
  d.addEventListener('close',()=>{d.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true});},{once:true});

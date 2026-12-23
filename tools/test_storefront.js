@@ -25,6 +25,13 @@ for(const p of run('data.map(x=>x.id)')){
  assert(markup.includes('Сравнить'));
  assert(!markup.includes('undefined ₽'));
 }
+assert(run("tradeForm(data.find(p=>p.name.includes('СТРИЖАННАЯ')))==='Стриженая форма (по прайсу)'"));
+assert(run("tradeForm(data.find(p=>p.name.includes('ЧУПА-ЧУПС')))==='Шаровидная формировка (по прайсу)'"));
+assert(run("careProfile(data.find(p=>p.name.includes('INVERSA')&&p.name.includes('Pa'))).habit===''"));
+assert(run("extraPage('services',new URLSearchParams()).includes('data-callback=\"service\"')"));
+assert(run("plantProfile(data.find(p=>p.name.includes('ISELI FASTIGIATE'))).photo.type==='Фото сорта'"));
+assert(run("plantProfile(data.find(p=>p.name.includes('CHENTRY BLUE'))).source.includes('rhs.org.uk')"));
+assert(fs.readFileSync('premium.css','utf8').includes('html:has(dialog[open]){overflow:hidden!important'));
 const groups=run("familyGroups('conifers')");assert.equal(groups.reduce((sum,g)=>sum+g.count,0),154);
 assert(run("catalogParams(new URLSearchParams('cat=conifers&group=Туя&hmin=50&hmax=150')).get('group')")==='Туя');
 const [a,b,c,d,e]=run('Array.from(new Map(data.map(p=>[p.name,p.id])).values()).slice(0,5)');

@@ -82,14 +82,14 @@ function plantProfile(p){
  const n=plantName(p),base=n.latin.split(' ‘')[0],reference=plantCareData[n.latin]||plantCareData[base];
  const generic=plantDescriptions[p.name.split(' ')[0].replace(',','')]||'Особенности растения и условия выращивания уточните у специалиста.';
  if(reference){
-  const details=[reference.light?'Освещение: '+reference.light.toLowerCase():null,reference.drainage?'Почва и влага: '+reference.drainage.toLowerCase():null,(!n.latin.includes('‘')&&reference.habit)?'Форма роста: '+reference.habit.toLowerCase():null].filter(Boolean);
+  const details=[reference.light?'Освещение: '+reference.light.toLowerCase():null,reference.drainage?'Почва и влага: '+reference.drainage.toLowerCase():null,(!tradeForm(p)&&!n.latin.includes('‘')&&reference.habit)?'Форма роста: '+reference.habit.toLowerCase():null].filter(Boolean);
   const scope=reference.name===n.latin&&n.latin.includes('‘')?'cultivar':'species';
   if(details.length)return {photo,description:details.join('. ')+'.',source:reference.source,scope};
  }
  return {photo,description:generic,source:null,scope:'general'};
 }
 function plantImage(photo,lazy=true){
- return `<img class="botanical-photo" src="${esc(photo.file)}" alt="${esc(photo.label)}" width="600" height="420" ${lazy?'loading="lazy"':''} decoding="async">`;
+ return `<img class="botanical-photo" src="${esc(portable?files[photo.file]:photo.file)}" alt="${esc(photo.label)}" width="600" height="420" ${lazy?'loading="lazy"':'loading="eager" fetchpriority="high"'} decoding="async">`;
 }
 function measureBlock(p){
  const d=dimensions(p);
@@ -207,7 +207,7 @@ function info(page){
  return `<div class="wrap nursery-section">${crumb(label)}${body}</div>`;
 }
 let timeout;function toast(t){let x=document.querySelector('.toast');x.textContent=t;x.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>x.classList.remove('show'),2600)}
-function render(){document.querySelector('#callback-dialog')?.close();chosen=0;detailQty=1;let {page,params}=route();if(!['home','catalog','product','cart','checkout','favorites','about','delivery','reviews','contacts',...Object.keys(shopPages)].includes(page))page='home';document.body.className=page==='home'?'home':'';let main=page==='home'?home():page==='catalog'?premiumCatalog(params):page==='product'?premiumProduct(find(params.get('id'))):page==='cart'?cartPage():page==='checkout'?checkout():page==='favorites'?`<div class="wrap section">${crumb('Избранное')}${pageHead('Избранное','Ваши сохранённые растения')}${fav.length?cards(data.filter(x=>fav.includes(x.id))):`<div class="empty"><h2>Список пока пуст</h2><p>Нажмите на сердечко у понравившегося растения.</p>${btn('catalog','В каталог')}</div>`}</div>`:shopPages[page]?extraPage(page,params):info(page);document.querySelector('#app').innerHTML=header()+`<main tabindex="-1" data-section="${page}">${main}</main>`+footer()+comparisonDialog()+'<div class="toast" role="status"></div>';decorateGarden();document.querySelectorAll('.navlinks a').forEach(a=>{const u=new URL(a.href,location.href),raw=portable?u.hash.slice(1).split('?')[0]:u.pathname.split('/').pop().replace('.html',''),key=raw==='index'||!raw?'home':raw;if(key===page&&!a.closest('#catalog-mega'))a.setAttribute('aria-current','page')});if(page==='catalog'){initPremiumCatalog(params);if(params.get('focus')&&!navigating)document.querySelector('#query').focus({preventScroll:true})}document.title=({home:'Питомник растений',catalog:'Каталог',product:find(params.get('id'))?.name,cart:'Корзина',favorites:'Избранное',checkout:'Оформление заказа',about:'О питомнике',delivery:'Доставка и оплата',contacts:'Контакты',reviews:'Отзывы'}[page]||'Питомник')+' — '+BRAND;updateSEO(page,params);initReferencePage(page,params);if(page==='admin')renderEditor();if(shopPreview()&&page!=='admin')document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="preview-banner">Предпросмотр локального черновика '+link('admin','Вернуться в редактор →','link')+'</div>')}
+function render(){document.querySelector('#callback-dialog')?.close();chosen=0;detailQty=1;let {page,params}=route();if(!['home','catalog','product','cart','checkout','favorites','about','delivery','reviews','contacts',...Object.keys(shopPages)].includes(page))page='home';document.body.className=page==='home'?'home':'';let main=page==='home'?home():page==='catalog'?premiumCatalog(params):page==='product'?premiumProduct(find(params.get('id'))):page==='cart'?cartPage():page==='checkout'?checkout():page==='favorites'?`<div class="wrap section">${crumb('Избранное')}${pageHead('Избранное','Ваши сохранённые растения')}${fav.length?cards(data.filter(x=>fav.includes(x.id))):`<div class="empty"><h2>Список пока пуст</h2><p>Нажмите на сердечко у понравившегося растения.</p>${btn('catalog','В каталог')}</div>`}</div>`:shopPages[page]?extraPage(page,params):info(page);document.querySelector('#app').innerHTML='<a class="skip-to-content" href="#main-content" onclick="event.preventDefault();document.getElementById(\'main-content\').focus()">К основному содержанию</a>'+header()+`<main id="main-content" tabindex="-1" data-section="${page}">${main}</main>`+footer()+comparisonDialog()+'<div class="toast" role="status"></div>';decorateGarden();document.querySelectorAll('.navlinks a').forEach(a=>{const u=new URL(a.href,location.href),raw=portable?u.hash.slice(1).split('?')[0]:u.pathname.split('/').pop().replace('.html',''),key=raw==='index'||!raw?'home':raw;if(key===page&&!a.closest('#catalog-mega'))a.setAttribute('aria-current','page')});if(page==='catalog'){initPremiumCatalog(params);if(params.get('focus')&&!navigating)document.querySelector('#query').focus({preventScroll:true})}document.title=({home:'Питомник растений',catalog:'Каталог',product:find(params.get('id'))?.name,cart:'Корзина',favorites:'Избранное',checkout:'Оформление заказа',about:'О питомнике',delivery:'Доставка и оплата',contacts:'Контакты',reviews:'Отзывы'}[page]||'Питомник')+' — '+BRAND;updateSEO(page,params);initReferencePage(page,params);if(page==='admin')renderEditor();if(shopPreview()&&page!=='admin')document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="preview-banner">Предпросмотр локального черновика '+link('admin','Вернуться в редактор →','link')+'</div>')}
 window.addEventListener('pageshow',e=>{if(e.persisted){loadState();render()}});window.addEventListener('storage',e=>{if(e.key===null||['garden_cart','garden_fav'].includes(e.key)){loadState();render()}});let navigating=false,pendingWave=null;if(portable)window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0);focusCatalogResults()});render();focusCatalogResults();installVariantNavigation();installReferenceNavigation();if(!portable){installNavigation();installLivingBackground();gardenIntro();}
 
 
@@ -245,7 +245,7 @@ function normalizeEntry(){if(portable)return;const nav=performance.getEntriesByT
 function installLivingBackground(){
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
  let frame=0,x=0,y=0,tx=0,ty=0,px=50,py=40,txp=50,typ=40;
- const update=()=>{frame=0;if(motion.matches||document.hidden||document.documentElement.classList.contains('wave-active'))return;
+ const update=()=>{frame=0;if(motion.matches||document.hidden||document.documentElement.classList.contains('wave-active')||document.querySelector('dialog[open],main[data-section=services],main[data-section=landscape]'))return;
  x+=(tx-x)*.14;y+=(ty-y)*.14;px+=(txp-px)*.14;py+=(typ-py)*.14;
  const style=document.documentElement.style;
  style.setProperty('--garden-x',x.toFixed(2)+'px');style.setProperty('--garden-y',y.toFixed(2)+'px');
@@ -254,7 +254,7 @@ function installLivingBackground(){
  };
  const queue=()=>{if(!frame&&!motion.matches)frame=requestAnimationFrame(update)};
  const reset=()=>{tx=0;ty=0;txp=50;typ=40;queue()};
- window.addEventListener('pointermove',e=>{if(motion.matches||document.documentElement.classList.contains('wave-active')||document.querySelector('.garden-intro'))return;
+ window.addEventListener('pointermove',e=>{if(motion.matches||document.documentElement.classList.contains('wave-active')||document.querySelector('.garden-intro, dialog[open],main[data-section=services],main[data-section=landscape]'))return;
  const nx=Math.min(1,Math.max(0,e.clientX/Math.max(innerWidth,1))),ny=Math.min(1,Math.max(0,e.clientY/Math.max(innerHeight,1)));
  tx=(nx-.5)*(e.pointerType==='touch'?24:58);ty=(ny-.5)*(e.pointerType==='touch'?18:42);txp=nx*100;typ=ny*100;queue()
  },{passive:true});

@@ -311,3 +311,16 @@ body:has(.callback-dialog[open]){overflow:hidden}
 .static-catalog li{break-inside:avoid;margin:0 0 10px;overflow-wrap:anywhere}
 .static-catalog a:hover{text-decoration:underline}
 @media(max-width:820px){.static-catalog ul{columns:2}}@media(max-width:480px){.static-catalog ul{columns:1}}
+
+/* Native modal top layer: the scrolling root (not just body) must be locked.
+   Keep the scrollbar gutter and let only the modal's own contents scroll. */
+html:has(dialog[open]){overflow:hidden!important;overscroll-behavior:none;scrollbar-gutter:stable}
+html:has(dialog[open]) body{overflow:hidden;overscroll-behavior:none}
+dialog[open]{overscroll-behavior:contain}
+html:has(dialog[open]) #app :not(dialog):not(dialog *),html:has(dialog[open]) #app :not(dialog):not(dialog *)::before,html:has(dialog[open]) #app :not(dialog):not(dialog *)::after{animation-play-state:paused!important}
+main[data-section="services"],main[data-section="landscape"]{--garden-x:0px;--garden-y:0px;--garden-light-x:50%;--garden-light-y:40%}
+main[data-section="services"]::before,main[data-section="services"]::after,main[data-section="landscape"]::before,main[data-section="landscape"]::after{animation:none!important;transform:none!important;translate:none!important}
+.skip-to-content{position:fixed;z-index:2200;top:8px;left:8px;background:#19392e;color:#fff;border:2px solid #fff;padding:12px 16px;border-radius:4px;transform:translateY(calc(-100% - 12px));font-weight:600}
+.skip-to-content:focus{transform:none;outline:3px solid #bdd393;outline-offset:2px}
+.comparison-close,.callback-close{cursor:pointer}
+@media(max-width:720px){.service-discuss,.compare-toggle,.compare-open{min-height:44px}.callback-dialog input,.callback-dialog select,.callback-dialog textarea,.premium-contact input,.premium-contact select,.premium-contact textarea{font-size:16px}}

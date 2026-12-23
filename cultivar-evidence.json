@@ -263,5 +263,288 @@
       ],
       "drainage": "Хороший дренаж"
     }
+  },
+  "Picea abies ‘Acrocona’": {
+    "description": "Крона компактная, с поникающими тёмно-зелёными ветвями. Розовые шишки на концах побегов заметны уже у молодых растений.",
+    "care": {
+      "name": "Picea abies ‘Acrocona’",
+      "source": "https://www.rhs.org.uk/plants/90634/picea-abies-acrocona/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Неправильная, раскидистая"
+    }
+  },
+  "Picea abies ‘Inversa’": {
+    "description": "Длинные ветви спускаются к земле, образуя плакучий силуэт. Высота и очертания свободно растущего сорта зависят от направления верхушки.",
+    "care": {
+      "name": "Picea abies ‘Inversa’",
+      "source": "https://conifersociety.org/conifers/picea-abies-inversa",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Плакучая"
+    }
+  },
+  "Picea abies ‘Little Gem’": {
+    "description": "Маленькая приплюснутая крона сложена из очень коротких густых побегов. Весенний светло-зелёный прирост выделяется на тёмной хвое.",
+    "care": {
+      "name": "Picea abies ‘Little Gem’",
+      "source": "https://www.rhs.org.uk/plants/94308/picea-abies-little-gem/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Подушковидная, округлая",
+      "growth": "Очень медленный"
+    }
+  },
+  "Picea abies ‘Pusch’": {
+    "description": "Медленно разрастающийся компактный куст с ярусами ветвей. Красные весенние шишки на концах побегов постепенно буреют, оставаясь заметными.",
+    "care": {
+      "name": "Picea abies ‘Pusch’",
+      "source": "https://conifersociety.org/conifers/picea-abies-pusch",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Округлая, раскидистая",
+      "growth": "Медленный"
+    }
+  },
+  "Picea abies ‘Rydal’": {
+    "description": "Плотная вертикальная ель особенно эффектна весной: новый прирост красный, а по мере созревания становится зелёным.",
+    "care": {
+      "name": "Picea abies ‘Rydal’",
+      "source": "https://www.rhs.org.uk/plants/53864/picea-abies-rydal/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Вертикальная, плотная"
+    }
+  },
+  "Picea abies ‘Nidiformis’": {
+    "description": "Низкие ветви располагаются почти горизонтальными слоями, образуя широкую крону с плоской верхней частью. Светло-зелёная хвоя подчёркивает её рельеф.",
+    "care": {
+      "name": "Picea abies ‘Nidiformis’",
+      "source": "https://conifersociety.org/conifers/picea-abies-nidiformis",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Широкая, подушковидная",
+      "growth": "Медленный"
+    }
+  },
+  "Picea abies ‘Cupressina’": {
+    "description": "Восходящие ветви складываются в узкий вертикальный силуэт. Зимой хвоя может становиться сизоватой; тяжёлый снег способен раздвигать ветви.",
+    "care": {
+      "name": "Picea abies ‘Cupressina’",
+      "source": "https://conifersociety.org/conifers/picea-abies-cupressina",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Узкая, колонновидная"
+    }
+  },
+  "Picea pungens ‘Hoopsii’": {
+    "description": "Чёткая узкоконическая крона покрыта жёсткой игольчатой хвоей насыщенного серебристо-голубого оттенка.",
+    "care": {
+      "name": "Picea pungens ‘Hoopsii’",
+      "source": "https://www.rhs.org.uk/plants/98036/picea-pungens-glauca-group-hoopsii/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Коническая, плотная"
+    }
+  },
+  "Picea pungens ‘Białobok’": {
+    "description": "Кремовые весенние приросты контрастируют с сизо-голубыми колючими иглами, затем постепенно приобретают цвет остальной хвои.",
+    "care": {
+      "name": "Picea pungens ‘Białobok’",
+      "source": "https://e-katalogroslin.pl/pdf/4505%2Cswierk-klujacy-bialobok_picea-pungens-bialobok#page=1",
+      "sourceLabel": "Związek Szkółkarzy Polskich"
+    }
+  },
+  "Picea glauca ‘Conica’": {
+    "description": "Короткие густо расположенные побеги создают ровный конус светло-зелёной хвои. Деревце прибавляет в размерах медленно.",
+    "care": {
+      "name": "Picea glauca ‘Conica’",
+      "source": "https://conifersociety.org/conifers/picea-glauca-conica",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Коническая, плотная",
+      "growth": "Медленный"
+    }
+  },
+  "Picea glauca ‘Echiniformis’": {
+    "description": "Невысокая густая крона напоминает округлую подушку. Тонкие серо-зелёные иглы и медленный рост характерны для этого сорта.",
+    "care": {
+      "name": "Picea glauca ‘Echiniformis’",
+      "source": "https://www.rhs.org.uk/plants/90592/picea-glauca-echiniformis/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая, подушковидная",
+      "growth": "Медленный"
+    }
+  },
+  "Juniperus squamata ‘Meyeri’": {
+    "description": "Ветви формируют открытую крону с выраженными серебристо-зелёными иглами; между побегами заметна тёплая окраска коры.",
+    "care": {
+      "name": "Juniperus squamata ‘Meyeri’",
+      "source": "https://www.rhs.org.uk/plants/91249/juniperus-squamata-meyeri/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Раскидистая, открытая"
+    }
+  },
+  "Juniperus squamata ‘Blue Star’": {
+    "description": "Плотные веточки с серебристо-стальной хвоей медленно образуют низкий округлый холмик. Подходит для выразительного нижнего яруса композиции.",
+    "care": {
+      "name": "Juniperus squamata ‘Blue Star’",
+      "source": "https://conifersociety.org/conifers/juniperus-squamata-blue-star",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Округлая, низкая",
+      "growth": "Медленный"
+    }
+  },
+  "Juniperus squamata ‘Blue Carpet’": {
+    "description": "Стелющиеся ветви покрывают пространство вокруг куста голубовато-серой хвоей. Для посадки подбирают место с хорошим дренажом и запасом ширины.",
+    "care": {
+      "name": "Juniperus squamata ‘Blue Carpet’",
+      "source": "https://www.rhs.org.uk/plants/74874/juniperus-squamata-blue-carpet/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Стелющаяся"
+    }
+  },
+  "Juniperus virginiana ‘Grey Owl’": {
+    "description": "Широкий куст с дуговидными ветвями и мелкой сизовато-зелёной чешуйчатой хвоей. Силуэт свободный, с живописно расположенными побегами.",
+    "care": {
+      "name": "Juniperus virginiana ‘Grey Owl’",
+      "source": "https://www.rhs.org.uk/plants/238921/juniperus-grey-owl/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Раскидистая, дуговидная"
+    }
+  },
+  "Juniperus chinensis ‘Blaauw’": {
+    "description": "Приподнятые ветви образуют вертикальный силуэт, а веерообразные сизо-серые побеги делают его фактурным. Предпочтительна хорошо дренированная почва.",
+    "care": {
+      "name": "Juniperus chinensis ‘Blaauw’",
+      "source": "https://www.rhs.org.uk/plants/93419/juniperus-chinensis-blaauw/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Вертикальная, восходящая"
+    }
+  },
+  "Juniperus scopulorum ‘Skyrocket’": {
+    "description": "Серебристо-голубые восходящие ветви складываются в очень узкую колонну. На солнечном месте укоренившееся растение переносит сухие периоды.",
+    "care": {
+      "name": "Juniperus scopulorum ‘Skyrocket’",
+      "source": "https://conifersociety.org/conifers/juniperus-scopulorum-skyrocket/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Узкая, колонновидная"
+    }
+  },
+  "Abies balsamea ‘Nana’": {
+    "description": "Округлый медленнорастущий куст с густыми веточками, покрытыми хвоей со всех сторон. Более светлый молодой прирост подчёркивает плотную фактуру.",
+    "care": {
+      "name": "Abies balsamea ‘Nana’",
+      "source": "https://conifersociety.org/conifers/abies-balsamea-nana/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Округлая, плотная",
+      "growth": "Медленный"
+    }
+  },
+  "Pinus mugo ‘Mops’": {
+    "description": "Короткие побеги и зелёная хвоя постепенно формируют плотную шаровидную крону. Сорт прибавляет в размерах медленно.",
+    "care": {
+      "name": "Pinus mugo ‘Mops’",
+      "source": "https://conifersociety.org/conifers/pinus-mugo-mops",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Шаровидная",
+      "growth": "Медленный"
+    }
+  },
+  "Pinus mugo ‘Gnom’": {
+    "description": "Компактная сосна образует округлую крону с тёмно-зелёной хвоей. На хорошо дренированном месте её можно выращивать на солнце или в полутени.",
+    "care": {
+      "name": "Pinus mugo ‘Gnom’",
+      "source": "https://www.rhs.org.uk/plants/98407/pinus-mugo-gnom/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая, плотная"
+    }
+  },
+  "Pinus sylvestris ‘Watereri’": {
+    "description": "Компактная сосна с ширококонической кроной и жёсткой голубовато-серой хвоей. С возрастом её силуэт становится более выразительным.",
+    "care": {
+      "name": "Pinus sylvestris ‘Watereri’",
+      "source": "https://conifersociety.org/conifers/pinus-sylvestris-watereri/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Ширококоническая",
+      "growth": "Медленный или умеренный"
+    }
+  },
+  "Pinus sylvestris ‘Chantry Blue’": {
+    "description": "Медленнорастущая сосна с широкой пирамидальной кроной, жёсткими серебристо-синими иглами и красноватой шелушащейся корой. Лучше проявляет окраску на солнце.",
+    "care": {
+      "name": "Pinus sylvestris ‘Chantry Blue’",
+      "source": "https://www.rhs.org.uk/plants/84553/pinus-sylvestris-chantry-blue/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Широкопирамидальная",
+      "growth": "Медленный"
+    }
+  },
+  "Pinus nigra ‘Black Prince’": {
+    "description": "В молодом возрасте крона округлая и приплюснутая, позже становится широкопирамидальной. Тёмная короткая хвоя оттеняет светлые зимние почки.",
+    "care": {
+      "name": "Pinus nigra ‘Black Prince’",
+      "source": "https://conifersociety.org/conifers/pinus-nigra-black-prince/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Округлая, затем широкопирамидальная",
+      "growth": "Медленный"
+    }
+  },
+  "Thuja occidentalis ‘Brabant’": {
+    "description": "Свободно растущая туя образует плотный вертикальный конус из ярко-зелёных веточек. Быстрый рост позволяет использовать сорт для изгородей.",
+    "care": {
+      "name": "Thuja occidentalis ‘Brabant’",
+      "source": "https://conifersociety.org/conifers/thuja-occidentalis-brabant",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Коническая, плотная",
+      "growth": "Быстрый"
+    }
+  },
+  "Thuja occidentalis ‘Globosa’": {
+    "description": "Светло-зелёные веерообразные веточки формируют шар, со временем становящийся полусферическим. Крону желательно беречь от тяжёлого снега.",
+    "care": {
+      "name": "Thuja occidentalis ‘Globosa’",
+      "source": "https://e-katalogroslin.pl/pdf/7130%2Czywotnik-zachodni-globosa_thuja-occidentalis-globosa#page=1",
+      "sourceLabel": "Związek Szkółkarzy Polskich",
+      "habit": "Округлая, полусферическая"
+    }
+  },
+  "Thuja occidentalis ‘Hoseri’": {
+    "description": "Компактная туя с правильной округлой кроной растёт медленно. Предпочитает умеренно влажную почву, солнце или полутень.",
+    "care": {
+      "name": "Thuja occidentalis ‘Hoseri’",
+      "source": "https://e-katalogroslin.pl/pdf/7141%2Czywotnik-zachodni-hoseri_thuja-occidentalis-hoseri#page=1",
+      "sourceLabel": "Związek Szkółkarzy Polskich",
+      "habit": "Шаровидная, плотная",
+      "growth": "Медленный"
+    }
+  },
+  "Thuja occidentalis ‘Mirjam’": {
+    "description": "Низкая шаровидная туя с золотистой чешуйчатой хвоей, приобретающей бронзовый оттенок в холодный сезон.",
+    "care": {
+      "name": "Thuja occidentalis ‘Mirjam’",
+      "source": "https://conifersociety.org/conifers/thuja-occidentalis-mirjam",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Шаровидная"
+    }
+  },
+  "Thuja occidentalis ‘Filiformis’": {
+    "description": "Длинные тонкие шнуровидные побеги свисают вокруг округлой кроны. Зимой зелёная хвоя может окрашиваться в янтарные тона.",
+    "care": {
+      "name": "Thuja occidentalis ‘Filiformis’",
+      "source": "https://conifersociety.org/conifers/thuja-occidentalis-filiformis/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Округлая, раскидистая"
+    }
+  },
+  "Thuja occidentalis ‘Degroot’s Spire’": {
+    "description": "Медленно растущая узкая колонна с закрученными зелёными чешуйчатыми побегами. В холодное время возможен пурпурный оттенок хвои.",
+    "care": {
+      "name": "Thuja occidentalis ‘Degroot’s Spire’",
+      "source": "https://www.rhs.org.uk/plants/241059/thuja-occidentalis-degroots-spire/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Узкая, колонновидная",
+      "growth": "Медленный"
+    }
+  },
+  "Thuja occidentalis ‘Holmstrup’": {
+    "description": "Компактный вертикальный силуэт формируют густые веточки глубокого зелёного цвета, сохраняющие окраску зимой.",
+    "care": {
+      "name": "Thuja occidentalis ‘Holmstrup’",
+      "source": "https://conifersociety.org/conifers/thuja-occidentalis-holmstrup/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Колонновидная, плотная"
+    }
   }
 }
