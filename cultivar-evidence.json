@@ -1,0 +1,267 @@
+{
+  "Picea abies ‘Tompa’": {
+    "description": "Медленно растущая ель с плотным коническим силуэтом. Светло-зелёный молодой прирост подчёркивает приподнятые ветви.",
+    "care": {
+      "name": "Picea abies ‘Tompa’",
+      "source": "https://conifersociety.org/conifers/picea-abies-tompa",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Коническая",
+      "growth": "Медленный"
+    }
+  },
+  "Picea pungens ‘Iseli Fastigiate’": {
+    "description": "Узкая вертикальная крона и голубая хвоя делают сорт выразительным акцентом там, где важно сохранить пространство по сторонам.",
+    "care": {
+      "name": "Picea pungens ‘Iseli Fastigiate’",
+      "source": "https://conifersociety.org/conifers/picea-pungens-iseli-fastigiate/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Узкая, вертикальная",
+      "growth": "Быстрый"
+    }
+  },
+  "Juniperus chinensis ‘Stricta’": {
+    "description": "Компактный можжевельник с коническим силуэтом. Молодая хвоя имеет голубоватый оттенок, взрослые побеги приобретают сине-зелёный цвет.",
+    "care": {
+      "name": "Juniperus chinensis ‘Stricta’",
+      "source": "https://www.rhs.org.uk/plants/99220/juniperus-chinensis-stricta/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Коническая",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Хороший дренаж"
+    }
+  },
+  "Pinus sylvestris ‘Globosa Viridis’": {
+    "description": "Длинные тёмно-зелёные иглы собраны плотными пучками на коротких веточках. Округлый силуэт выглядит особенно рельефно при боковом освещении.",
+    "care": {
+      "name": "Pinus sylvestris ‘Globosa Viridis’",
+      "source": "https://conifersociety.org/conifers/pinus-sylvestris-globosa-viridis",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Округлая",
+      "growth": "Медленный",
+      "lightKeys": [
+        "sun"
+      ],
+      "light": "Солнце"
+    }
+  },
+  "Thuja occidentalis ‘Aureospicata’": {
+    "description": "Густые блестящие зелёные побеги со светлыми золотистыми кончиками. Зимой окраска становится более приглушённой; взрослые растения могут терять часть жёлтого оттенка.",
+    "care": {
+      "name": "Thuja occidentalis ‘Aureospicata’",
+      "source": "https://conifersociety.org/conifers/thuja-occidentalis-aureaspicata/",
+      "sourceLabel": "American Conifer Society",
+      "growth": "Быстрый"
+    }
+  },
+  "Acer platanoides ‘Globosum’": {
+    "description": "Формирует густую округлую крону. Летом зелёные лопастные листья создают мягкую тень, осенью окрашиваются в жёлтые тона.",
+    "care": {
+      "name": "Acer platanoides ‘Globosum’",
+      "source": "https://www.rhs.org.uk/plants/99961/acer-platanoides-globosum/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная / хорошо дренированная"
+    }
+  },
+  "Prunus cerasifera ‘Pissardii’": {
+    "description": "Листопадное дерево с тёмными красно-пурпурными листьями. Ранней весной светло-розовые цветки создают контраст с молодой листвой.",
+    "care": {
+      "name": "Prunus cerasifera ‘Pissardii’",
+      "source": "https://www.rhs.org.uk/plants/99810/prunus-cerasifera-pissardii/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая, прямостоячая",
+      "lightKeys": [
+        "sun"
+      ],
+      "light": "Солнце",
+      "drainage": "Влажная, хорошо дренированная / хорошо дренированная"
+    }
+  },
+  "Sambucus nigra ‘Aurea’": {
+    "description": "Кустарник с золотистыми перистыми листьями и кремовыми соцветиями. Подходит для выразительных цветовых сочетаний; размещение согласуйте с учётом будущих размеров.",
+    "care": {
+      "name": "Sambucus nigra ‘Aurea’",
+      "source": "https://www.rhs.org.uk/plants/50844/sambucus-nigra-aurea/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Lonicera periclymenum ‘Serotina’": {
+    "description": "Лиана для опор и вертикального озеленения. Душистые трубчатые цветки с пурпурно-красной наружной стороной и жёлтой серединой собраны на концах побегов.",
+    "care": {
+      "name": "Lonicera periclymenum ‘Serotina’",
+      "source": "https://www.rhs.org.uk/plants/93077/lonicera-periclymenum-serotina/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Вьющаяся",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Weigela florida ‘Eva Rathke’": {
+    "description": "Компактная округлая вейгела с тёмной листвой и красными цветками в конце весны — начале лета. Подходит для цветущих групп.",
+    "care": {
+      "name": "Weigela florida ‘Eva Rathke’",
+      "source": "https://www.rhs.org.uk/plants/97890/weigela-eva-rathke/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая, кустистая",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Cornus sericea ‘Kelseyi’": {
+    "description": "Невысокий округлый дёрен с плотной листвой и тонкими побегами. Осенью листья приобретают красновато-пурпурные тона, зимой видна яркая окраска ветвей.",
+    "care": {
+      "name": "Cornus sericea ‘Kelseyi’",
+      "source": "https://www.rhs.org.uk/plants/30659/cornus-sericea-kelseyi/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая, компактная",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Betula pendula ‘Youngii’": {
+    "description": "Плакучая берёза с зонтичной кроной и длинными ветвями, спускающимися к земле. Осенняя листва приобретает жёлтый оттенок.",
+    "care": {
+      "name": "Betula pendula ‘Youngii’",
+      "source": "https://www.rhs.org.uk/plants/92990/betula-pendula-subsp-pendula-youngii/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Плакучая, зонтичная",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная / хорошо дренированная"
+    }
+  },
+  "Acer platanoides ‘Drummondii’": {
+    "description": "Клён с плотной округлой кроной и лопастными листьями с широкой светлой каймой. Осенью пёстрая листва желтеет.",
+    "care": {
+      "name": "Acer platanoides ‘Drummondii’",
+      "source": "https://www.rhs.org.uk/plants/254/acer-platanoides-drummondii-v/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Ulmus glabra ‘Camperdownii’": {
+    "description": "Плакучая форма вяза с крупными шероховатыми листьями. Выразительный каскад ветвей особенно хорошо читается как одиночное дерево.",
+    "care": {
+      "name": "Ulmus glabra ‘Camperdownii’",
+      "source": "https://www.rhs.org.uk/plants/96715/ulmus-glabra-camperdownii/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Плакучая",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная / хорошо дренированная"
+    }
+  },
+  "Berberis thunbergii ‘Maria’": {
+    "description": "Вертикальный кустарник с золотистой листвой, сохраняющий компактный колонновидный силуэт. Весной появляются мелкие светло-жёлтые цветки.",
+    "care": {
+      "name": "Berberis thunbergii ‘Maria’",
+      "source": "https://www.rhs.org.uk/plants/240951/berberis-thunbergii-maria/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Колонновидная"
+    }
+  },
+  "Hydrangea paniculata ‘Sundae Fraise’": {
+    "description": "Компактная метельчатая гортензия с плотными соцветиями. В течение сезона они меняют цвет от светло-зелёного через белый к розовому, постепенно становясь насыщеннее.",
+    "care": {
+      "name": "Hydrangea paniculata ‘Sundae Fraise’",
+      "source": "https://www.rhs.org.uk/plants/305541/hydrangea-paniculata-sundae-fraise-rensun/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Прямостоячая, компактная",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Berberis thunbergii ‘Golden Ring’": {
+    "description": "Колючий кустарник с пурпурными листьями, обведёнными тонкой золотистой каймой. Осенью листва краснеет.",
+    "care": {
+      "name": "Berberis thunbergii ‘Golden Ring’",
+      "source": "https://www.rhs.org.uk/plants/47996/berberis-thunbergii-f-atropurpurea-golden-ring-v/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Хороший дренаж"
+    }
+  },
+  "Berberis thunbergii ‘Admiration’": {
+    "description": "Карликовый барбарис с яркой красно-оранжевой листвой и тонкой золотой каймой. Компактный габитус удобен для невысоких декоративных композиций.",
+    "care": {
+      "name": "Berberis thunbergii ‘Admiration’",
+      "source": "https://www.rhs.org.uk/plants/217800/berberis-thunbergii-admiration/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Компактная"
+    }
+  },
+  "Hydrangea paniculata ‘Rensun’ (SUNDAE FRAISE)": {
+    "description": "Компактная метельчатая гортензия с плотными соцветиями. В течение сезона они меняют цвет от светло-зелёного через белый к розовому, постепенно становясь насыщеннее.",
+    "care": {
+      "name": "Hydrangea paniculata ‘Sundae Fraise’",
+      "source": "https://www.rhs.org.uk/plants/305541/hydrangea-paniculata-sundae-fraise-rensun/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Прямостоячая, компактная",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "light": "Солнце / полутень",
+      "drainage": "Влажная, хорошо дренированная"
+    }
+  },
+  "Pinus sylvestris ‘Globosa’": {
+    "description": "Невысокая округлая сосна с короткими, слегка изогнутыми тёмно-зелёными иглами. Медленный рост помогает сохранять выразительную компактную форму.",
+    "care": {
+      "name": "Pinus sylvestris ‘Globosa’",
+      "source": "https://www.rhs.org.uk/plants/103378/pinus-sylvestris-globosa/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "growth": "Медленный",
+      "light": "Солнце",
+      "lightKeys": [
+        "sun"
+      ],
+      "drainage": "Хороший дренаж"
+    }
+  }
+}

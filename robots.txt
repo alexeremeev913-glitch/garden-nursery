@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexeremeev913-glitch.github.io/garden-nursery/sitemap.xml

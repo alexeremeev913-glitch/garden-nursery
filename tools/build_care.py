@@ -29,6 +29,8 @@ d['Thuja occidentalis ‘Smaragd’']={'name':'Thuja occidentalis ‘Smaragd’'
 d['Thuja occidentalis ‘Danica’']={'name':'Thuja occidentalis ‘Danica’','source':'https://www.rhs.org.uk/plants/68725/thuja-occidentalis-danica/details','sourceLabel':'Royal Horticultural Society','habit':'Плотная, шаровидная','growth':'Медленный'}
 d['Pinus heldreichii ‘Mint Truffle’']={'name':'Pinus heldreichii ‘Mint Truffle’','source':'https://conifersociety.org/conifers/pinus-heldreichii-mint-truffle','sourceLabel':'American Conifer Society','habit':'Широкая вертикальная, овальная','growth':'Умеренный'}
 d['Pinus heldreichii ‘Malink’']={'name':'Pinus heldreichii ‘Malink’','source':'https://conifersociety.org/conifers/pinus-heldreichii-malink/','sourceLabel':'American Conifer Society','habit':'Плотная, пирамидальная'}
+for latin, entry in json.loads((root/'cultivar-evidence.json').read_text()).items():
+ d[latin]=entry['care']
 (root/'plant-care.js').write_text('const plantCareData = '+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
 names=json.loads((root/'plant-names.js').read_text().split('=',1)[1].strip().rstrip(';'))
 print('verified care profiles',len(d),'covered plant names',sum(v['latin'] in d or v['latin'].split(' ‘')[0] in d for v in names.values()),'exact cultivar records',sum('‘' in n for n in d))
