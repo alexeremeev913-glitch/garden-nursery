@@ -909,5 +909,141 @@
       "habit": "Куртинная",
       "bloom": "Лето"
     }
+  },
+  "Paeonia lactiflora ‘Laura Dessert’": {
+    "description": "Махровые душистые цветки с бело-розовыми наружными лепестками и кремово-жёлтым центром. Рассечённая листва создаёт лёгкий зелёный фон.",
+    "care": {
+      "name": "Paeonia lactiflora ‘Laura Dessert’",
+      "source": "https://www.rhs.org.uk/plants/70684/paeonia-lactiflora-laura-dessert/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная"
+    }
+  },
+  "Paeonia lactiflora ‘Mrs. J. V. Edlund’": {
+    "description": "Поздний сорт с крепкими длинными стеблями, тёмно-зелёной листвой и крупными душистыми белыми цветками с широкими восковидными лепестками.",
+    "care": {
+      "name": "Paeonia lactiflora ‘Mrs. J. V. Edlund’",
+      "source": "https://americanpeonysociety.org/cultivars/peony-registry/mrs-j-v-edlund/",
+      "sourceLabel": "American Peony Society",
+      "habit": "Куртинная"
+    }
+  },
+  "Paeonia lactiflora ‘Duchesse de Nemours’": {
+    "description": "Травянистый пион с тёмно-зелёной рассечённой листвой и крупными махровыми белыми ароматными цветками.",
+    "care": {
+      "name": "Paeonia lactiflora ‘Duchesse de Nemours’",
+      "source": "https://www.rhs.org.uk/plants/96414/paeonia-lactiflora-duchesse-de-nemours/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная"
+    }
+  },
+  "Paeonia lactiflora ‘Sorbet’": {
+    "description": "Душистые цветки с чередующимися слоями нежно-розовых и белых лепестков. Цветение приходится на начало лета.",
+    "care": {
+      "name": "Paeonia lactiflora ‘Sorbet’",
+      "source": "https://www.rhs.org.uk/plants/138723/paeonia-lactiflora-sorbet/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Paeonia lactiflora ‘Alexander Fleming’": {
+    "description": "Махровые розовые ароматные цветки на фоне тёмно-зелёных рассечённых листьев; цветение в начале и середине лета.",
+    "care": {
+      "name": "Paeonia lactiflora ‘Alexander Fleming’",
+      "source": "https://www.rhs.org.uk/plants/48822/paeonia-lactiflora-alexander-fleming/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Paeonia ‘Coral Sunset’": {
+    "description": "Ароматные полумахровые цветки раскрываются кораллово-розовыми, постепенно светлея до нежного кремового оттенка.",
+    "care": {
+      "name": "Paeonia ‘Coral Sunset’",
+      "source": "https://www.rhs.org.uk/plants/219551/paeonia-coral-sunset/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Paeonia ‘Bartzella’": {
+    "description": "Межсекционный гибрид с глубоко рассечённой листвой и крупными душистыми цветками лимонно-жёлтого цвета. Цветки полумахровые или махровые.",
+    "care": {
+      "name": "Paeonia ‘Bartzella’",
+      "source": "https://www.rhs.org.uk/plants/178427/paeonia-bartzella-i/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Sorbus aria ‘Magnifica’": {
+    "description": "Молодое дерево с узкой вертикальной кроной и зелёными листьями с серебристой изнанкой. Весной цветёт кремово-белым; оранжево-красные плоды сохраняются до начала зимы.",
+    "care": {
+      "name": "Sorbus aria ‘Magnifica’",
+      "source": "https://www.rhs.org.uk/plants/72576/sorbus-aria-magnifica/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Узкая вертикальная",
+      "bloom": "Весна"
+    }
+  },
+  "Crataegus × mordenensis ‘Toba’": {
+    "description": "Дерево с округлой кроной и лопастными листьями. В конце весны распускаются махровые цветки, меняющие окраску с белой или бледно-розовой на насыщенно-розовую.",
+    "care": {
+      "name": "Crataegus × mordenensis ‘Toba’",
+      "source": "https://www.rhs.org.uk/plants/97242/crataegus-%C3%97-mordenensis-toba-d/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "bloom": "Весна"
+    }
+  },
+  "Symphoricarpos × doorenbosii ‘Mother of Pearl’": {
+    "description": "Листопадный куст с овальными зелёными листьями. После небольших бело-розовых летних цветков появляются светло-розовые декоративные плоды.",
+    "care": {
+      "name": "Symphoricarpos × doorenbosii ‘Mother of Pearl’",
+      "source": "https://www.rhs.org.uk/plants/93403/symphoricarpos-%C3%97-doorenbosii-mother-of-pearl/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая",
+      "bloom": "Лето"
+    }
+  },
+  "Ilex aquifolium ‘Alaska’": {
+    "description": "Узкоконическая крона с блестящими колючими вечнозелёными листьями. Женская форма может образовывать красные декоративные плоды при подходящем опылении.",
+    "care": {
+      "name": "Ilex aquifolium ‘Alaska’",
+      "source": "https://www.rhs.org.uk/plants/47294/ilex-aquifolium-alaska-f/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Узкоконическая"
+    }
+  },
+  "Philadelphus ‘Bouquet Blanc’": {
+    "description": "Прямостоячий листопадный куст с яркой зелёной листвой. Летом появляются душистые белые цветки, от полумахровых до махровых.",
+    "care": {
+      "name": "Philadelphus ‘Bouquet Blanc’",
+      "source": "https://www.rhs.org.uk/plants/56014/philadelphus-bouquet-blanc-d/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Прямостоячая",
+      "bloom": "Лето"
+    }
+  },
+  "Philadelphus × lemoinei ‘Mont Blanc’": {
+    "description": "Компактный куст с тёмно-зелёными зубчатыми листьями. В первой половине лета раскрываются кисти простых душистых белых цветков.",
+    "care": {
+      "name": "Philadelphus × lemoinei ‘Mont Blanc’",
+      "source": "https://www.rhs.org.uk/plants/12651/philadelphus-%C3%97-lemoinei-mont-blanc/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Компактная",
+      "bloom": "Лето"
+    }
+  },
+  "Spiraea × cinerea ‘Kaziu’": {
+    "description": "Густой куст с дугообразными побегами и золотистыми листьями на светлом месте. Весной ветви покрываются множеством белых цветков.",
+    "care": {
+      "name": "Spiraea × cinerea ‘Kaziu’",
+      "source": "https://olszanowski.com.pl/53/tawula-szara-kaziu-pbr.html",
+      "sourceLabel": "Описание оригинатора",
+      "habit": "Густая, дуговидная",
+      "bloom": "Весна"
+    }
   }
 }

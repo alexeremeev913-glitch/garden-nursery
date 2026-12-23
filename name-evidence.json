@@ -82,5 +82,101 @@
     "latin": "Astilbe ‘Betsy Cuperus’",
     "source": "https://www.rhs.org.uk/plants/95723/astilbe-betsy-cuperus-thunbergii-hybrid/details",
     "note": "По RHS — гибрид астильбы Тунберга."
+  },
+  "Пион «Лаура десерт»": {
+    "ru": "Пион молочноцветковый «Laura Dessert»",
+    "latin": "Paeonia lactiflora ‘Laura Dessert’",
+    "source": "https://www.rhs.org.uk/plants/70684/paeonia-lactiflora-laura-dessert/details"
+  },
+  "Пион «Миссис Жеве Эдлунд»": {
+    "ru": "Пион молочноцветковый «Mrs. J. V. Edlund»",
+    "latin": "Paeonia lactiflora ‘Mrs. J. V. Edlund’",
+    "source": "https://americanpeonysociety.org/cultivars/peony-registry/mrs-j-v-edlund/"
+  },
+  "Пион «Дюшес де Немур»": {
+    "ru": "Пион молочноцветковый «Duchesse de Nemours»",
+    "latin": "Paeonia lactiflora ‘Duchesse de Nemours’",
+    "source": "https://www.rhs.org.uk/plants/96414/paeonia-lactiflora-duchesse-de-nemours/details"
+  },
+  "Пион «Сорбет»": {
+    "ru": "Пион молочноцветковый «Sorbet»",
+    "latin": "Paeonia lactiflora ‘Sorbet’",
+    "source": "https://www.rhs.org.uk/plants/138723/paeonia-lactiflora-sorbet/details"
+  },
+  "Пион «Др. Александр Флеминг»": {
+    "ru": "Пион молочноцветковый «Alexander Fleming»",
+    "latin": "Paeonia lactiflora ‘Alexander Fleming’",
+    "source": "https://www.rhs.org.uk/plants/48822/paeonia-lactiflora-alexander-fleming/details"
+  },
+  "Пион «Корал Сансет»": {
+    "ru": "Пион гибридный «Coral Sunset»",
+    "latin": "Paeonia ‘Coral Sunset’",
+    "source": "https://www.rhs.org.uk/plants/219551/paeonia-coral-sunset/details"
+  },
+  "Пион « Бартзелла»": {
+    "ru": "Пион ИТО-гибрид «Bartzella»",
+    "latin": "Paeonia ‘Bartzella’",
+    "source": "https://www.rhs.org.uk/plants/178427/paeonia-bartzella-i/details"
+  },
+  "Пион Кенигин Вильгельмена": {
+    "ru": "Пион «Кенигин Вильгельмина»",
+    "latin": "Paeonia",
+    "note": "Возможное соответствие — Paeonia lactiflora ‘Queen Wilhelmina’ (реестр American Peony Society); этикетку питомника необходимо сверить.",
+    "source": "https://americanpeonysociety.org/cultivars/peony-registry/queen-wilhelmina/"
+  },
+  "Рябина Ария Магнифика": {
+    "ru": "Рябина ария «Magnifica»",
+    "latin": "Sorbus aria ‘Magnifica’",
+    "source": "https://www.rhs.org.uk/plants/72576/sorbus-aria-magnifica/details"
+  },
+  "Боярышник Морденский «Тоба» 10/12": {
+    "ru": "Боярышник морденский «Toba» 10/12",
+    "latin": "Crataegus × mordenensis ‘Toba’",
+    "source": "https://www.rhs.org.uk/plants/97242/crataegus-%C3%97-mordenensis-toba-d/details"
+  },
+  "Снежноягодник розовоплодный «Mother of pearl»": {
+    "ru": "Снежноягодник Доренбоза «Mother of Pearl»",
+    "latin": "Symphoricarpos × doorenbosii ‘Mother of Pearl’",
+    "source": "https://www.rhs.org.uk/plants/93403/symphoricarpos-%C3%97-doorenbosii-mother-of-pearl/details"
+  },
+  "Падуб «Alaska»": {
+    "ru": "Падуб остролистный «Alaska»",
+    "latin": "Ilex aquifolium ‘Alaska’",
+    "source": "https://www.rhs.org.uk/plants/47294/ilex-aquifolium-alaska-f/details"
+  },
+  "Чубушник гибридный «Bouquet Blanc»": {
+    "ru": "Чубушник «Bouquet Blanc»",
+    "latin": "Philadelphus ‘Bouquet Blanc’",
+    "source": "https://www.rhs.org.uk/plants/56014/philadelphus-bouquet-blanc-d/details"
+  },
+  "Чубушник «Монблан»": {
+    "ru": "Чубушник Лемуана «Mont Blanc»",
+    "latin": "Philadelphus × lemoinei ‘Mont Blanc’",
+    "source": "https://www.rhs.org.uk/plants/12651/philadelphus-%C3%97-lemoinei-mont-blanc/details"
+  },
+  "Спирея серая «Kaziu»": {
+    "ru": "Спирея серая «Kaziu»",
+    "latin": "Spiraea × cinerea ‘Kaziu’",
+    "source": "https://olszanowski.com.pl/53/tawula-szara-kaziu-pbr.html"
+  },
+  "Боярышник «Кроваво-Красный»": {
+    "ru": "Боярышник кроваво-красный",
+    "latin": "Crataegus sanguinea",
+    "source": "https://www.rhs.org.uk/plants/30840/crataegus-sanguinea/details"
+  },
+  "Бузульник Предевальского": {
+    "ru": "Бузульник Пржевальского",
+    "latin": "Ligularia przewalskii",
+    "source": "https://www.rhs.org.uk/plants/23892/ligularia-przewalskii/details"
+  },
+  "Сорбарония Мичурина Ра 150+": {
+    "ru": "Сорбарония Мичурина, штамб 150+",
+    "latin": "× Sorbaronia mitschurinii",
+    "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=507230"
+  },
+  "Жимолость Гекрота Голдфлейм": {
+    "ru": "Жимолость Гекрота «Gold Flame»",
+    "latin": "Lonicera × heckrottii ‘Gold Flame’",
+    "source": "https://www.rhs.org.uk/plants/74914/lonicera-%C3%97-heckrottii-gold-flame-hort-1/details"
   }
 }

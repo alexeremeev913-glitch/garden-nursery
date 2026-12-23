@@ -102,6 +102,8 @@ assert.equal(run('saveDraft(candidate)'),true);
 assert(run("plantProfile(data.find(p=>p.name==='Сосна крючковатая «NANA»')).scope==='species'"));
 assert(run("plantProfile(data.find(p=>p.name==='Гортензия древовидная «Анабель»')).photo.type==='Фото сорта'"));
 assert(run("plantName(data.find(p=>p.name.includes('Ruby Annabelle'))).latin.includes('Ncha3')"));
+assert(run("plantProfile(data.find(p=>p.name==='Пион « Бартзелла»')).photo.type==='Фото сорта'"));
+assert(run("plantName(data.find(p=>p.name==='Пион « Бартзелла»')).latin==='Paeonia ‘Bartzella’'"));
 const dom=new Map();
 context.document.createElement=()=>({setAttribute(k,v){this[k]=v}});
 context.document.head={append(n){if(n.rel==='canonical')dom.set('link[rel=canonical]',n);else if(n.id)dom.set('#'+n.id,n);else if(n.name)dom.set('meta[name="'+n.name+'"]',n);else if(n.property)dom.set('meta[property="'+n.property+'"]',n)}};

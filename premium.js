@@ -253,9 +253,10 @@ function updateSEO(page,params){
  const base=portable?'https://alexeremeev913-glitch.github.io/garden-nursery/':new URL('.',location.href).href;
  const p=page==='product'?find(params.get('id')):null,a=page==='blog'?shopData().articles.find(x=>x.id===params.get('id')):null,s=page==='services'?serviceData.find(x=>x.id===params.get('id')):null;
  const supplied=page==='supplies'?shopData().supplies.find(x=>x.id===params.get('id')):page==='offers'?activeOffers(shopData().offers).find(x=>x.id===params.get('id')):page==='projects'?shopData().projects.find(x=>x.id===params.get('id')):null;
- const title=p?plantTitle(p):a?a.title:s?s.title:supplied?supplied.title:shopPages[page]||({home:'Питомник растений в Мытищах',catalog:params.get('cat')?catName(params.get('cat')):'Каталог растений',about:'О питомнике',delivery:'Доставка и оплата',contacts:'Контакты',reviews:'Отзывы'}[page]||document.querySelector('main h1')?.textContent||BRAND);
+ const headingText=(document.querySelector('main h1')?.innerText||document.querySelector('main h1')?.textContent||'').replace(/\s+/g,' ').trim();
+ const title=p?plantTitle(p):a?a.title:s?s.title:supplied?supplied.title:shopPages[page]||({home:'Питомник растений в Мытищах',catalog:params.get('cat')?catName(params.get('cat')):'Каталог растений',about:'О питомнике',delivery:'Доставка и оплата',contacts:'Контакты',reviews:'Отзывы'}[page]||headingText||BRAND);
  document.title=title+' — '+BRAND;
- const desc=p?plantProfile(p).description+' Размер '+dimensions(p).value+'; '+packageInfo(dimensions(p).pack).short+'. Цены и наличие уточняйте у питомника.':a?a.summary:s?s.desc:supplied?supplied.summary:document.querySelector('main h1')?.textContent+' — питомник растений «Хвойный сад», Мытищи.';
+ const desc=p?plantProfile(p).description+' Размер '+dimensions(p).value+'; '+packageInfo(dimensions(p).pack).short+'. Цены и наличие уточняйте у питомника.':a?a.summary:s?s.desc:supplied?supplied.summary:(headingText||BRAND)+' — питомник растений «Хвойный сад», Мытищи.';
  const primary=p?data.find(r=>r.name===p.name&&r.cat===p.cat):null;
  const canonicalUrl=base+(page==='home'?'index':page)+'.html'+(p?'?id='+primary.id:a?'?id='+encodeURIComponent(a.id):s?'?id='+encodeURIComponent(s.id):supplied?'?id='+encodeURIComponent(supplied.id):page==='catalog'&&params.get('cat')?'?cat='+encodeURIComponent(params.get('cat')):'');
  let c=document.querySelector('link[rel=canonical]');if(!c){c=document.createElement('link');c.rel='canonical';document.head.append(c)}c.href=canonicalUrl;
