@@ -18,6 +18,8 @@ changes={
 }
 for raw,(ru,latin,note,source) in changes.items():
  if raw in d:d[raw]={'ru':ru.replace('Перванa','Первана'),'latin':latin,'note':note,'source':source}
+for raw,reviewed in json.loads((root/'name-evidence.json').read_text()).items():
+ if raw in d:d[raw]=reviewed
 p.write_text('const plantNames = '+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
 print('Refined',sum(k in d for k in changes),'names')
 profile=root/'plant-profiles.js';s=profile.read_text()

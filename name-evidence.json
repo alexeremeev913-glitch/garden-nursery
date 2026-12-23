@@ -1,0 +1,86 @@
+{
+  "Бересклет крылатый Compactus": {
+    "ru": "Бересклет крылатый «Compactus»",
+    "latin": "Euonymus alatus ‘Compactus’"
+  },
+  "Боярышник обыкновенный «Пауль Скарлет» 10/12": {
+    "ru": "Боярышник обыкновенный «Paul’s Scarlet» 10/12",
+    "latin": "Crataegus × media ‘Paul’s Scarlet’"
+  },
+  "Клен остролистный «PRINCETON GOLD» штамб 200": {
+    "ru": "Клён остролистный «Princeton Gold» штамб 200",
+    "latin": "Acer platanoides ‘Prigo’",
+    "note": "Princeton Gold — торговое название сорта Prigo; высота штамба сохранена по прайсу.",
+    "source": "https://www.rhs.org.uk/plants/117421/acer-platanoides-princeton-gold-prigo/details"
+  },
+  "Барбарис Тунберга «Kelleris»": {
+    "ru": "Барбарис Тунберга «Kelleriis»",
+    "latin": "Berberis thunbergii ‘Kelleriis’"
+  },
+  "Барбарис Тунберга «Green carpet»": {
+    "ru": "Барбарис Тунберга «Green Carpet»",
+    "latin": "Berberis thunbergii ‘Green Carpet’"
+  },
+  "Гортензия древовидная «Ruby Annabelle»": {
+    "ru": "Гортензия древовидная «Ruby Annabelle»",
+    "latin": "Hydrangea arborescens ‘Ncha3’",
+    "source": "https://www.rhs.org.uk/plants/357496/hydrangea-arborescens-ruby-annabelle-ncha3/details",
+    "note": "Ruby Annabelle — торговое название сорта Ncha3 по RHS."
+  },
+  "Гортензия древовидная «Sweet Annabelle»": {
+    "ru": "Гортензия древовидная «Sweet Annabelle»",
+    "latin": "Hydrangea arborescens ‘Ncha4’",
+    "source": "https://www.rhs.org.uk/plants/357497/hydrangea-arborescens-sweet-annabelle-ncha4/details",
+    "note": "Sweet Annabelle — торговое название сорта Ncha4 по RHS."
+  },
+  "Гортензия древовидная «Candybeiie Bubblegum»": {
+    "ru": "Гортензия древовидная «Candybelle Bubblegum»",
+    "latin": "Hydrangea arborescens ‘Grhyar1407’",
+    "source": "https://www.rhs.org.uk/plants/383676/hydrangea-arborescens-candybelle-bubblegum-grhyar1407/details",
+    "note": "Candybelle Bubblegum — торговое название сорта Grhyar1407 по RHS."
+  },
+  "Спирея серая «Grefshаeim»": {
+    "ru": "Спирея серая «Grefsheim»",
+    "latin": "Spiraea × cinerea ‘Grefsheim’",
+    "source": "https://www.rhs.org.uk/plants/76395/spiraea-%C3%97-cinerea-grefsheim/details"
+  },
+  "Черемуха «Маака»": {
+    "ru": "Черёмуха Маака",
+    "latin": "Prunus maackii",
+    "source": "https://www.rhs.org.uk/plants/14005/prunus-maackii/details"
+  },
+  "Ива «Хакуро — Нишики»": {
+    "ru": "Ива цельнолистная «Hakuro-nishiki»",
+    "latin": "Salix integra ‘Hakuro-nishiki’",
+    "source": "https://www.rhs.org.uk/plants/66597/salix-integra-hakuro-nishiki-v/details"
+  },
+  "Сирень «Мейера Палибин»": {
+    "ru": "Сирень Мейера «Palibin»",
+    "latin": "Syringa meyeri ‘Palibin’",
+    "source": "https://www.rhs.org.uk/plants/202850/syringa-meyeri-palibin/details"
+  },
+  "Гортензия крупноцветковая": {
+    "ru": "Гортензия крупнолистная",
+    "latin": "Hydrangea macrophylla",
+    "source": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+    "note": "В исходном прайсе — «гортензия крупноцветковая»; сорт не указан."
+  },
+  "Кровохлебка лекарственная «Tanna»": {
+    "ru": "Кровохлёбка «Tanna»",
+    "latin": "Sanguisorba ‘Tanna’",
+    "source": "https://www.rhs.org.uk/plants/183840/sanguisorba-tanna/details",
+    "note": "В прайсе указана кровохлёбка лекарственная; RHS регистрирует Tanna под названием рода."
+  },
+  "Астильба гибридная «Chocolate Shogun»": {
+    "ru": "Астильба гибридная «Chocolate Shogun»",
+    "latin": "Astilbe ‘Chocolate Shogun’",
+    "source": "https://www.rhs.org.uk/plants/333194/astilbe-chocolate-shogun-thunbergii-hybrid/details",
+    "note": "По RHS — гибрид астильбы Тунберга."
+  },
+  "Астильба Тунберга «Betsy Cuperus»": {
+    "ru": "Астильба гибридная «Betsy Cuperus»",
+    "latin": "Astilbe ‘Betsy Cuperus’",
+    "source": "https://www.rhs.org.uk/plants/95723/astilbe-betsy-cuperus-thunbergii-hybrid/details",
+    "note": "По RHS — гибрид астильбы Тунберга."
+  }
+}

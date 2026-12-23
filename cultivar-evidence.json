@@ -49,11 +49,12 @@
     }
   },
   "Thuja occidentalis ‘Aureospicata’": {
-    "description": "Густые блестящие зелёные побеги со светлыми золотистыми кончиками. Зимой окраска становится более приглушённой; взрослые растения могут терять часть жёлтого оттенка.",
+    "description": "Плотная вертикальная туя с зелёной хвоей и золотистыми концами молодых побегов. Зимой окраска становится более приглушённой.",
     "care": {
       "name": "Thuja occidentalis ‘Aureospicata’",
       "source": "https://conifersociety.org/conifers/thuja-occidentalis-aureaspicata/",
       "sourceLabel": "American Conifer Society",
+      "habit": "Плотная, узкопирамидальная",
       "growth": "Быстрый"
     }
   },
@@ -545,6 +546,368 @@
       "source": "https://conifersociety.org/conifers/thuja-occidentalis-holmstrup/",
       "sourceLabel": "American Conifer Society",
       "habit": "Колонновидная, плотная"
+    }
+  },
+  "Larix decidua ‘Pendula’": {
+    "description": "Плакучая лиственница с ниспадающими ветвями и нежно-зелёной весенней хвоей. Осенью хвоя желтеет и опадает. Форма взрослой кроны зависит от формировки.",
+    "care": {
+      "name": "Larix decidua ‘Pendula’",
+      "source": "https://conifersociety.org/conifers/larix-decidua-pendula/",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Плакучая",
+      "growth": "Быстрый"
+    }
+  },
+  "Thuja occidentalis ‘Danica’": {
+    "description": "Невысокая плотная туя с округлым силуэтом. Яркая зелень плоских веточек зимой может приобрести бронзовый тон.",
+    "care": {
+      "name": "Thuja occidentalis ‘Danica’",
+      "source": "https://www.rhs.org.uk/plants/68725/thuja-occidentalis-danica/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Плотная, шаровидная",
+      "growth": "Медленный",
+      "light": "Солнце",
+      "lightKeys": [
+        "sun"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная"
+    }
+  },
+  "Thuja occidentalis ‘Golden Globe’": {
+    "description": "Округлая медленно растущая туя с мягкими золотисто-жёлтыми веточками. Светлая хвоя выразительно контрастирует с тёмно-зелёными соседями.",
+    "care": {
+      "name": "Thuja occidentalis ‘Golden Globe’",
+      "source": "https://conifersociety.org/conifers/thuja-occidentalis-golden-globe",
+      "sourceLabel": "American Conifer Society",
+      "habit": "Шаровидная",
+      "growth": "Медленный"
+    }
+  },
+  "Thuja occidentalis ‘Smaragd’": {
+    "description": "Стройный конус из густых ярко-зелёных веточек. Медленно наращивает крону; подходит для одиночной посадки или зелёной ширмы.",
+    "care": {
+      "name": "Thuja occidentalis ‘Smaragd’",
+      "source": "https://www.rhs.org.uk/plants/75683/thuja-occidentalis-smaragd/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "light": "Солнце",
+      "lightKeys": [
+        "sun"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "habit": "Коническая",
+      "growth": "Медленный"
+    }
+  },
+  "Euonymus alatus ‘Compactus’": {
+    "description": "Компактный листопадный куст с раскидистой кроной и характерными пробковыми рёбрами на ветвях. Осенью листья окрашиваются в насыщенный розово-красный цвет.",
+    "care": {
+      "name": "Euonymus alatus ‘Compactus’",
+      "source": "https://www.rhs.org.uk/plants/89363/euonymus-alatus-compactus/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Компактная, раскидистая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная"
+    }
+  },
+  "Crataegus × media ‘Paul’s Scarlet’": {
+    "description": "Декоративный боярышник с округлой кроной, глянцевой лопастной листвой и группами махровых красно-розовых цветков весной. Ветви могут иметь колючки.",
+    "care": {
+      "name": "Crataegus × media ‘Paul’s Scarlet’",
+      "source": "https://www.rhs.org.uk/plants/516637/crataegus-%C3%97-media-pauls-scarlet-d/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная"
+    }
+  },
+  "Sorbus aucuparia ‘Fastigiata’": {
+    "description": "Медленно растущая рябина с устремлёнными вверх крепкими ветвями и узкой кроной. В начале лета появляются светлые соцветия, а к осени — кисти красных плодов.",
+    "care": {
+      "name": "Sorbus aucuparia ‘Fastigiata’",
+      "source": "https://www.rhs.org.uk/plants/97177/sorbus-aucuparia-fastigiata/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Узкая, вертикальная",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "growth": "Медленный"
+    }
+  },
+  "Prunus virginiana ‘Schubert’": {
+    "description": "Побеги образуют пирамидальный силуэт. Молодые листья весной зелёные, затем постепенно приобретают красно-пурпурную окраску, сохраняющуюся большую часть сезона.",
+    "care": {
+      "name": "Prunus virginiana ‘Schubert’",
+      "source": "https://woodyplants.nres.uiuc.edu/plant/pruvisc",
+      "sourceLabel": "University of Illinois",
+      "habit": "Пирамидальная"
+    }
+  },
+  "Acer platanoides ‘Prigo’": {
+    "description": "Клён с яркой золотистой листвой и красноватыми черешками. Взрослое дерево образует широкую вертикальную крону; штамбовая формировка меняет его силуэт.",
+    "care": {
+      "name": "Acer platanoides ‘Prigo’",
+      "source": "https://www.rhs.org.uk/plants/117421/acer-platanoides-princeton-gold-prigo/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Широкая, вертикальная",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная"
+    }
+  },
+  "Berberis thunbergii ‘Kelleriis’": {
+    "description": "Небольшие округлые листья с зелёно-белой мраморной окраской. Осенью светлые участки становятся розовыми или красными, на ветвях могут сохраняться продолговатые красные плоды.",
+    "care": {
+      "name": "Berberis thunbergii ‘Kelleriis’",
+      "source": "https://www.rhs.org.uk/plants/89179/berberis-thunbergii-kelleriis-v/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустовидная",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная"
+    }
+  },
+  "Berberis thunbergii ‘Green Carpet’": {
+    "description": "Зелёные листья на дуговидных побегах образуют низкую разрастающуюся крону. Осенью куст меняет окраску на оранжево-красную, после весенних цветков появляются красные плоды.",
+    "care": {
+      "name": "Berberis thunbergii ‘Green Carpet’",
+      "source": "https://www.rhs.org.uk/plants/81367/berberis-thunbergii-green-carpet/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Раскидистая, дуговидная",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная"
+    }
+  },
+  "Hydrangea arborescens ‘Annabelle’": {
+    "description": "Листопадный куст с широкой зелёной листвой. Летом над кроной раскрываются крупные белоснежные шаровидные соцветия.",
+    "care": {
+      "name": "Hydrangea arborescens ‘Annabelle’",
+      "source": "https://www.rhs.org.uk/plants/63034/hydrangea-arborescens-annabelle/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Лето"
+    }
+  },
+  "Salix integra ‘Hakuro-nishiki’": {
+    "description": "Весенняя листва розовая, затем в ней сочетаются кремовые и зелёные оттенки. К лету крона становится зеленее, а концы побегов слегка поникают.",
+    "care": {
+      "name": "Salix integra ‘Hakuro-nishiki’",
+      "source": "https://www.rhs.org.uk/plants/66597/salix-integra-hakuro-nishiki-v/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая, концы ветвей поникают",
+      "light": "Солнце",
+      "lightKeys": [
+        "sun"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Весна"
+    }
+  },
+  "Syringa meyeri ‘Palibin’": {
+    "description": "Медленно растущий компактный куст с небольшими тёмно-зелёными листьями и прямостоячими кистями душистых розовато-сиреневых цветков.",
+    "care": {
+      "name": "Syringa meyeri ‘Palibin’",
+      "source": "https://www.rhs.org.uk/plants/202850/syringa-meyeri-palibin/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Компактная, кустистая",
+      "light": "Солнце",
+      "lightKeys": [
+        "sun"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Весна"
+    }
+  },
+  "Spiraea betulifolia ‘Tor’": {
+    "description": "Аккуратная округлая крона с небольшими тёмно-зелёными листьями. Летом появляются белые щитки, а осенью листва приобретает оранжевые, красные и пурпурные тона.",
+    "care": {
+      "name": "Spiraea betulifolia ‘Tor’",
+      "source": "https://www.rhs.org.uk/plants/286772/spiraea-betulifolia-tor/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Лето"
+    }
+  },
+  "Spiraea × cinerea ‘Grefsheim’": {
+    "description": "Тонкие дуговидные ветви покрыты узкой серо-зелёной листвой. Весной вдоль побегов раскрываются многочисленные небольшие белые цветки.",
+    "care": {
+      "name": "Spiraea × cinerea ‘Grefsheim’",
+      "source": "https://www.rhs.org.uk/plants/76395/spiraea-%C3%97-cinerea-grefsheim/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Дуговидная, компактная",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Весна"
+    }
+  },
+  "Spiraea betulifolia ‘Tor Gold’": {
+    "description": "Молодые округлые листья ярко-золотистые, летом становятся жёлто-зелёными. Белые соцветия и насыщенная осенняя окраска подчёркивают округлую форму куста.",
+    "care": {
+      "name": "Spiraea betulifolia ‘Tor Gold’",
+      "source": "https://www.rhs.org.uk/plants/317174/spiraea-betulifolia-tor-gold/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Округлая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Лето"
+    }
+  },
+  "Hydrangea arborescens ‘Ncha3’": {
+    "description": "Компактный густой куст с зубчатой тёмно-зелёной листвой. С середины лета формирует округлые соцветия красновато-розовых оттенков, которые могут светлеть.",
+    "care": {
+      "name": "Hydrangea arborescens ‘Ncha3’",
+      "source": "https://www.rhs.org.uk/plants/357496/hydrangea-arborescens-ruby-annabelle-ncha3/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая, округлая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Лето / осень"
+    }
+  },
+  "Hydrangea arborescens ‘Ncha4’": {
+    "description": "Куст с крупными округлыми соцветиями: насыщенно-розовые бутоны раскрываются в более нежный розовый цвет, а позднее оттенок меняется на зеленоватый.",
+    "care": {
+      "name": "Hydrangea arborescens ‘Ncha4’",
+      "source": "https://www.rhs.org.uk/plants/357497/hydrangea-arborescens-sweet-annabelle-ncha4/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая, округлая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Лето / осень"
+    }
+  },
+  "Hydrangea arborescens ‘Grhyar1407’": {
+    "description": "Невысокий округлый куст с зубчатыми листьями зелёных и бронзовых тонов. На прочных цветоносах летом и в начале осени раскрываются розовые куполовидные соцветия.",
+    "care": {
+      "name": "Hydrangea arborescens ‘Grhyar1407’",
+      "source": "https://www.rhs.org.uk/plants/383676/hydrangea-arborescens-candybelle-bubblegum-grhyar1407/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Кустистая, округлая",
+      "light": "Солнце / полутень",
+      "lightKeys": [
+        "sun",
+        "part"
+      ],
+      "drainage": "Умеренно влажная, хорошо дренированная",
+      "bloom": "Лето / осень"
+    }
+  },
+  "Syringa × hyacinthiflora ‘Buffon’": {
+    "description": "Прямостоячий куст с сердцевидной листвой. В середине и конце весны появляются плотные соцветия простых розово-сиреневых цветков с лёгким ароматом.",
+    "care": {
+      "name": "Syringa × hyacinthiflora ‘Buffon’",
+      "source": "https://www.rhs.org.uk/plants/79801/syringa-%C3%97-hyacinthiflora-buffon/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Прямостоячая",
+      "bloom": "Весна"
+    }
+  },
+  "Nepeta × faassenii ‘Kit Cat’": {
+    "description": "Компактный многолетник с ароматными серо-зелёными опушёнными листьями. С начала лета до начала осени цветёт фиолетовыми и светло-голубыми колосками.",
+    "care": {
+      "name": "Nepeta × faassenii ‘Kit Cat’",
+      "source": "https://www.rhs.org.uk/plants/190012/nepeta-%C3%97-faassenii-kit-cat/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето / осень"
+    }
+  },
+  "Nepeta × faassenii ‘Dropmore’": {
+    "description": "Куртина ароматной серо-зелёной листвы. Вертикальные цветоносы с сине-фиолетовыми цветками украшают растение на протяжении лета.",
+    "care": {
+      "name": "Nepeta × faassenii ‘Dropmore’",
+      "source": "https://www.rhs.org.uk/plants/174892/nepeta-%C3%97-faassenii-dropmore/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Sanguisorba ‘Tanna’": {
+    "description": "Компактная куртина сизо-зелёной ажурной листвы. Летом над ней поднимаются тонкие ветвящиеся стебли с небольшими тёмно-красными цилиндрическими соцветиями.",
+    "care": {
+      "name": "Sanguisorba ‘Tanna’",
+      "source": "https://www.rhs.org.uk/plants/183840/sanguisorba-tanna/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето / осень"
+    }
+  },
+  "Astilbe ‘Chocolate Shogun’": {
+    "description": "Многолетник с рассечённой шоколадно-бронзовой листвой. Во второй половине лета на тёмно-красных цветоносах появляются нежные розовые метёлки.",
+    "care": {
+      "name": "Astilbe ‘Chocolate Shogun’",
+      "source": "https://www.rhs.org.uk/plants/333194/astilbe-chocolate-shogun-thunbergii-hybrid/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Astilbe ‘Betsy Cuperus’": {
+    "description": "Куртина блестящей рассечённой зелёной листвы с изящными дуговидными метёлками мелких бледно-розовых цветков во второй половине лета.",
+    "care": {
+      "name": "Astilbe ‘Betsy Cuperus’",
+      "source": "https://www.rhs.org.uk/plants/95723/astilbe-betsy-cuperus-thunbergii-hybrid/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
+    }
+  },
+  "Rodgersia podophylla ‘Braunlaub’": {
+    "description": "Молодые пальчатые листья тёмно-бронзовые, летом зеленеют, а осенью приобретают медный оттенок. В середине лета над листвой поднимаются белые метёлки.",
+    "care": {
+      "name": "Rodgersia podophylla ‘Braunlaub’",
+      "source": "https://www.rhs.org.uk/plants/209145/rodgersia-podophylla-braunlaub/details",
+      "sourceLabel": "Royal Horticultural Society",
+      "habit": "Куртинная",
+      "bloom": "Лето"
     }
   }
 }
