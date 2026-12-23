@@ -225,7 +225,7 @@ body:has(.callback-dialog[open]){overflow:hidden}
 .family-chip,.family-more summary{display:inline-flex;align-items:center;gap:7px;background:#f4f6ed;border:1px solid #d6dfcf;color:#32543e;padding:8px 11px;font:500 12px/1.15 var(--body-font,Arial,sans-serif);border-radius:20px;cursor:pointer;white-space:nowrap}
 .family-chip small{color:#6b846a;font-size:11px}.family-chip[aria-pressed="true"]{background:#244a38;color:#fff;border-color:#244a38}.family-chip[aria-pressed="true"] small{color:#d9ead1}.family-chip:hover,.family-more summary:hover{border-color:#87a080}
 .family-more{display:block}.family-more summary{list-style:none}.family-more summary::-webkit-details-marker{display:none}.family-more[open]{flex-basis:100%}.family-more[open]>div{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
-.garden-task-section{margin-top:clamp(35px,5vw,75px)!important}
+.garden-task-section{margin-top:clamp(35px,5vw,75px)!important;margin-inline:auto}
 .garden-tasks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch}
 .garden-task{display:flex;flex-direction:column;overflow:hidden;border:1px solid #d5ded0;border-radius:4px;background:#faf9f3;color:#244936;min-width:0;transition:transform .23s,border-color .23s}
 .garden-task:hover{transform:translateY(-4px);border-color:#8fa68a}
