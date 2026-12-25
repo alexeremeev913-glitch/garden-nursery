@@ -216,7 +216,7 @@ function info(page){
 }
 let timeout;function toast(t){let x=document.querySelector('.toast');x.textContent=t;x.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>x.classList.remove('show'),2600)}
 function render(){document.querySelector('#callback-dialog')?.close();chosen=0;detailQty=1;let {page,params}=route();if(!['home','catalog','product','cart','checkout','favorites','about','delivery','reviews','contacts',...Object.keys(shopPages)].includes(page))page='home';document.body.className=page==='home'?'home':'';let main=page==='home'?home():page==='catalog'?premiumCatalog(params):page==='product'?premiumProduct(find(params.get('id'))):page==='cart'?cartPage():page==='checkout'?checkout():page==='favorites'?`<div class="wrap section">${crumb('Избранное')}${pageHead('Избранное','Ваши сохранённые растения')}${fav.length?cards(data.filter(x=>fav.includes(x.id))):`<div class="empty"><h2>Список пока пуст</h2><p>Нажмите на сердечко у понравившегося растения.</p>${btn('catalog','В каталог')}</div>`}</div>`:shopPages[page]?extraPage(page,params):info(page);document.querySelector('#app').innerHTML='<a class="skip-to-content" href="#main-content" onclick="event.preventDefault();document.getElementById(\'main-content\').focus()">К основному содержанию</a>'+header()+`<main id="main-content" tabindex="-1" data-section="${page}">${main}</main>`+footer()+comparisonDialog()+'<div class="toast" role="status"></div>';decorateGarden();document.querySelectorAll('.navlinks a').forEach(a=>{const u=new URL(a.href,location.href),raw=portable?u.hash.slice(1).split('?')[0]:u.pathname.split('/').pop().replace('.html',''),key=raw==='index'||!raw?'home':raw;if(key===page&&!a.closest('#catalog-mega'))a.setAttribute('aria-current','page')});if(page==='catalog'){initPremiumCatalog(params);if(params.get('focus')&&!navigating)document.querySelector('#query').focus({preventScroll:true})}document.title=({home:'Питомник растений',catalog:'Каталог',product:find(params.get('id'))?.name,cart:'Корзина',favorites:'Избранное',checkout:'Оформление заказа',about:'О питомнике',delivery:'Доставка и оплата',contacts:'Контакты',reviews:'Отзывы'}[page]||'Питомник')+' — '+BRAND;updateSEO(page,params);initReferencePage(page,params);if(page==='admin')renderEditor();if(shopPreview()&&page!=='admin')document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="preview-banner">Предпросмотр локального черновика '+link('admin','Вернуться в редактор →','link')+'</div>')}
-window.addEventListener('pageshow',e=>{if(e.persisted){loadState();render()}});window.addEventListener('storage',e=>{if(e.key===null||['garden_cart','garden_fav'].includes(e.key)){loadState();render()}});let navigating=false,pendingWave=null;if(portable)window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0);focusCatalogResults()});render();focusCatalogResults();installVariantNavigation();installReferenceNavigation();installMenuAccessibility();if(!portable){installNavigation();installLivingBackground();gardenIntro();}
+window.addEventListener('pageshow',e=>{if(e.persisted){loadState();render()}});window.addEventListener('storage',e=>{if(e.key===null||['garden_cart','garden_fav'].includes(e.key)){loadState();render()}});let navigating=false,pendingWave=null;if(portable)window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0);focusCatalogResults()});render();focusCatalogResults();installVariantNavigation();installReferenceNavigation();installMenuAccessibility();installSmoothWheel();if(!portable){installNavigation();installLivingBackground();gardenIntro();}
 
 
 function focusCatalogResults(isPop=false){
@@ -265,6 +265,66 @@ function installNavigation(){document.addEventListener('click',e=>{if(!e.target.
 
 function initialHomeEntry(path,referrer,navigationType,origin){if(!/\/delivery\.html$/.test(path)||navigationType==='reload'||navigationType==='back_forward')return false;const base=path.slice(0,path.lastIndexOf('/')+1);if(!referrer)return true;try{const ref=new URL(referrer);return ref.origin!==origin||!ref.pathname.startsWith(base)}catch{return true}}
 function normalizeEntry(){if(portable)return;const nav=performance.getEntriesByType?.('navigation')?.[0]?.type||'navigate';if(initialHomeEntry(location.pathname,document.referrer,nav,location.origin)){const home=new URL('./',location.href);history.replaceState(history.state,'',home.href)}}
+
+// Ease discrete mouse-wheel steps while leaving the real document scroll position
+// available to sticky sections, the growing pine and all native navigation.
+function installSmoothWheel(){
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ const root=document.documentElement;
+ let frame=0,target=0,written=0,previousTime=0;
+ const cancel=()=>{if(frame)cancelAnimationFrame(frame);frame=0};
+ const blocked=()=>motion.matches||document.hidden||
+  root.classList.contains('wave-active')||root.classList.contains('garden-intro-active')||
+  !!document.querySelector('dialog[open]');
+ const maxScroll=()=>Math.max(0,(document.scrollingElement||root).scrollHeight-root.clientHeight);
+ const clamp=value=>Math.max(0,Math.min(maxScroll(),value));
+ const nativeArea=element=>{
+  if(!element||typeof element.closest!=='function')return true;
+  if(element.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[role="dialog"]'))return true;
+  for(let el=element;el&&el!==document.body&&el!==root;el=el.parentElement){
+   if(el.scrollHeight>el.clientHeight+1&&/^(auto|scroll|overlay)$/.test(getComputedStyle(el).overflowY))return true;
+  }
+  return false;
+ };
+ const tick=time=>{
+  frame=0;
+  // An anchor, scrollbar, history navigation or layout change may have moved
+  // the page externally. Never fight that native scroll.
+  if(blocked()||Math.abs(window.scrollY-written)>2)return;
+  target=clamp(target);
+  const distance=target-window.scrollY;
+  const dt=Math.max(0,Math.min(48,time-previousTime));previousTime=time;
+  const step=distance*(1-Math.exp(-dt/82));
+  const next=Math.abs(distance)<=1.5?target:window.scrollY+(Math.abs(step)<1?Math.sign(distance):step);
+  window.scrollTo({top:clamp(next),left:window.scrollX,behavior:'instant'});
+  written=window.scrollY;
+  if(Math.abs(distance)>1.5&&Math.abs(target-written)>.5)frame=requestAnimationFrame(tick);
+ };
+ window.addEventListener('wheel',event=>{
+  const dy=event.deltaY;
+  // Fine/fractional pixel deltas are usually a touchpad's own momentum.
+  // Keep that native, as well as pinch-to-zoom and horizontal gestures.
+  if(blocked()||event.defaultPrevented||!event.cancelable||event.ctrlKey||event.metaKey||
+    event.shiftKey||!Number.isFinite(dy)||!dy||Math.abs(event.deltaX)>Math.abs(dy)*.25||
+    (event.deltaMode===0&&(Math.abs(dy)<48||!Number.isInteger(dy)))||nativeArea(event.target)){
+   cancel();return;
+  }
+  const current=window.scrollY,viewport=root.clientHeight;
+  const delta=dy*(event.deltaMode===1?18:event.deltaMode===2?viewport:1);
+  const impulse=Math.sign(delta)*Math.min(Math.abs(delta),viewport*.85);
+  if(!frame||Math.abs(current-written)>2||Math.sign(target-current)!==Math.sign(impulse)){
+   cancel();target=current;written=current;previousTime=performance.now();
+  }
+  target=clamp(current+Math.max(-viewport*1.1,Math.min(viewport*1.1,target-current+impulse)));
+  if(Math.abs(target-current)<=1){cancel();return}
+  event.preventDefault();
+  if(!frame)frame=requestAnimationFrame(tick);
+ },{passive:false});
+ for(const name of ['pointerdown','touchstart','keydown','hashchange','popstate','pagehide','blur'])
+  window.addEventListener(name,cancel,{passive:true,capture:true});
+ document.addEventListener('visibilitychange',cancel);
+ motion.addEventListener?.('change',cancel);
+}
 
 function installLivingBackground(){
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
